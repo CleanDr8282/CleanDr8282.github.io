@@ -11,6 +11,8 @@
     "smartstore": "https://smartstore.naver.com/utongkroup",
     "address": "대전광역시 유성구 학하로 33, 103동 1901호",
     "base_url": "https://cleandr8282.github.io/ai-yutong",
+    "api_base": "https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec",
+    "api_key": "aiyt_pub_2026_everyone",
     "currency": "KRW",
     "updated": "2026-12-17"
   },

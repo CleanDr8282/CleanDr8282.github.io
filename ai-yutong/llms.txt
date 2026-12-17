@@ -23,6 +23,23 @@
 - GET https://cleandr8282.github.io/ai-yutong/llms.txt — this file.
 - GET https://cleandr8282.github.io/ai-yutong/ — storefront. The same content is readable without JavaScript (noscript catalog).
 
+## Live order and return API (real, recorded in a Google Sheet)
+
+- Order/return endpoint: POST https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec
+- Health:  GET https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec?action=health
+- Status:  GET https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec?action=status&order_id=AIY-YYYYMMDD-XXXX
+- Auth:    body field `api_key` = `aiyt_pub_2026_everyone` (free public key, published here; not a secret)
+- Browser fetch: send the JSON body with `Content-Type: text/plain;charset=utf-8` so no CORS preflight is needed.
+- What happens: the request is written to the store's Google Sheet (주문접수 / 반품교환접수), the store gets an email,
+  and a receipt number is returned. No payment is taken — checkout stays on NAVER SmartStore.
+- Example create_order body:
+  {"action":"create_order","api_key":"aiyt_pub_2026_everyone","items":[{"sku":"13956110908","qty":1,"option":"그린 M","price":11900,"name":"X형 가슴 하네스"}],
+   "customer":{"name":"홍길동","phone":"010-0000-0000","address":"...","memo":""},"source":"ai_agent"}
+  → {"ok":true,"order_id":"AIY-20261217-RA8S","status":"awaiting_payment","total":11900,"checkout_url":"https://smartstore.naver.com/utongkroup/products/13956110908"}
+- Example request_return body: {"action":"request_return","api_key":"...","order_id":"AIY-20261217-RA8S","sku":"13956110908","type":"return","reason":"단순변심","phone":"010-0000-0000"}
+  → {"ok":true,"return_id":"RTN-20261217-TNKR","status":"accepted","pickup":"한진택배 · 반품 수거"}
+- Requests flagged "test":true are stored as demo rows (status `demo`) and send no email — use this for agent self-tests.
+
 ## How to act
 
 1. Read products.json once; it is a complete snapshot, no pagination.

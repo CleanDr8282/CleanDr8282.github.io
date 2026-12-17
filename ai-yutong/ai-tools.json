@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "description": "AI유통 store tools for AI agents. Search 31 Korean lifestyle products, create an order request, and file a return/exchange request. Read-only catalog needs no key; write tools need an API key.",
   "base_url": "https://cleandr8282.github.io/ai-yutong",
+  "endpoint": "https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec",
+  "endpoint_note": "실제 주문·반품을 받는 Google Apps Script 웹앱입니다. POST는 JSON 본문(text/plain)으로, 조회는 GET으로 호출합니다. 로그인 없이 익명 호출이 가능합니다.",
   "transport": {
     "type": "http+json",
     "content_type": "application/json",
@@ -11,9 +13,10 @@
   },
   "auth": {
     "type": "api_key",
-    "in": "header",
-    "name": "X-AIYUTONG-KEY",
-    "note": "쇼핑 모드의 🤖 AI Agent 모드에서 무료 키를 발급받을 수 있습니다. 읽기 도구(search_products)는 키 없이 호출됩니다."
+    "in": "body",
+    "name": "api_key",
+    "public_key": "aiyt_pub_2026_everyone",
+    "note": "무료 공개 키입니다(스토어 AI Agent 모드에 그대로 게시됨). 쓰기 도구(create_order, request_return)의 본문에 api_key로 넣습니다. 읽기(search_products, products.json)는 키 없이 호출됩니다."
   },
   "rate_limit": {
     "requests_per_minute": 60,
@@ -108,6 +111,7 @@
     {
       "name": "create_order",
       "description": "장바구니 기준으로 주문을 요청합니다. 결제는 발생하지 않으며, 접수 후 스마트스토어 주문 링크가 반환됩니다.",
+      "endpoint": "POST https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec",
       "input_schema": {
         "type": "object",
         "required": [
@@ -208,6 +212,7 @@
     {
       "name": "request_return",
       "description": "수령한 주문의 반품·교환을 접수합니다. 수거 택배는 한진택배, 반품 배송비는 상품별 안내값을 따릅니다.",
+      "endpoint": "POST https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec",
       "input_schema": {
         "type": "object",
         "required": [
@@ -319,6 +324,8 @@
   "resources": {
     "catalog": "https://cleandr8282.github.io/ai-yutong/products.json",
     "llms": "https://cleandr8282.github.io/ai-yutong/llms.txt",
-    "storefront": "https://cleandr8282.github.io/ai-yutong/"
+    "storefront": "https://cleandr8282.github.io/ai-yutong/",
+    "order_api": "https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec",
+    "order_api_health": "https://script.google.com/macros/s/AKfycbzYCxes67h4XrM70YP9zQqxdbFsOK_ODrjIEbI7t_eeTM9OCK-3LBgUYfqFuM2zFztAVA/exec?action=health"
   }
 }
