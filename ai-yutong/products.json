@@ -1,0 +1,1381 @@
+{
+  "store": {
+    "name": "AI유통",
+    "name_ko": "에이아이유통",
+    "tagline": "AI COMMERCE PLATFORM",
+    "operator": "유통그룹",
+    "ceo": "김지형",
+    "business_no": "182-75-00708",
+    "phone": "010-5431-2360",
+    "email": "utongkroup@gmail.com",
+    "smartstore": "https://smartstore.naver.com/utongkroup",
+    "address": "대전광역시 유성구 학하로 33, 103동 1901호",
+    "base_url": "https://cleandr8282.github.io/ai-yutong",
+    "currency": "KRW",
+    "updated": "2026-12-17"
+  },
+  "categories": [
+    {
+      "id": "living",
+      "name": "생활·욕실",
+      "path": "생활/건강 > 욕실용품·세탁용품"
+    },
+    {
+      "id": "silver",
+      "name": "실버·시니어",
+      "path": "생활/건강 > 건강관리·욕실안전"
+    },
+    {
+      "id": "pet",
+      "name": "반려동물",
+      "path": "생활/건강 > 반려동물"
+    },
+    {
+      "id": "baby",
+      "name": "아기·완구",
+      "path": "유아·완구 > 놀이·외출"
+    },
+    {
+      "id": "food",
+      "name": "홍삼·식품",
+      "path": "식품 > 차·젤리"
+    }
+  ],
+  "count": 31,
+  "products": [
+    {
+      "id": "aiyt-01",
+      "sku": "13954787705",
+      "supplier_no": "66552082",
+      "name": "모던 무타공 욕실 선반 2단",
+      "title": "모던 무타공 욕실 선반 2단 화장실 수납 물빠짐 선반 브라운 그레이",
+      "category": {
+        "id": "living",
+        "name": "생활·욕실"
+      },
+      "price": {
+        "list": 19900,
+        "sale": 14900,
+        "discount": 5000,
+        "discount_percent": 25,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 5000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "브라운",
+        "그레이"
+      ],
+      "summary": "못도 드릴도 필요 없는 2단 선반. 물빠짐 구조라 젖은 샴푸병을 올려도 물이 고이지 않습니다.",
+      "tags": [
+        "욕실",
+        "화장실",
+        "선반",
+        "수납",
+        "정리",
+        "물빠짐",
+        "2단",
+        "무타공",
+        "샴푸"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13954787705",
+      "image": "assets/p13954787705.jpg",
+      "image_alt": "모던 무타공 욕실 선반 2단",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-02",
+      "sku": "13954822983",
+      "supplier_no": "60124362",
+      "name": "크리미 이동식 트롤리 빨래바구니",
+      "title": "크리미 이동식 트롤리 빨래바구니 대용량 슬림 세탁실 수납",
+      "category": {
+        "id": "living",
+        "name": "생활·욕실"
+      },
+      "price": {
+        "list": 19900,
+        "sale": 14900,
+        "discount": 5000,
+        "discount_percent": 25,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4500,
+        "island_surcharge": 6500
+      },
+      "options": [
+        "크림"
+      ],
+      "summary": "바퀴와 손잡이가 달린 슬림 빨래바구니. 세탁기 옆 좁은 틈에 쏙 들어갑니다.",
+      "tags": [
+        "빨래바구니",
+        "세탁",
+        "빨래",
+        "수납",
+        "트롤리",
+        "이동식",
+        "욕실"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13954822983",
+      "image": "assets/p13954822983.jpg",
+      "image_alt": "크리미 이동식 트롤리 빨래바구니",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-03",
+      "sku": "13954868704",
+      "supplier_no": "69656192",
+      "name": "무타공 접이식 미니 건조대",
+      "title": "무타공 흡착식 접이식 미니 건조대 벽걸이 아코디언 빨래건조대",
+      "category": {
+        "id": "living",
+        "name": "생활·욕실"
+      },
+      "price": {
+        "list": 17900,
+        "sale": 14900,
+        "discount": 3000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4500,
+        "island_surcharge": 6500
+      },
+      "options": [],
+      "summary": "흡착식으로 붙였다 접었다. 빨래 한두 개 널기 딱 좋은 벽걸이 미니 건조대.",
+      "tags": [
+        "빨래건조대",
+        "건조대",
+        "미니",
+        "접이식",
+        "무타공",
+        "흡착",
+        "욕실"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13954868704",
+      "image": "assets/p13954868704.jpg",
+      "image_alt": "무타공 접이식 미니 건조대",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-04",
+      "sku": "13954896138",
+      "supplier_no": "63671005",
+      "name": "원목 달 모양 벽걸이 후크",
+      "title": "원목 달 모양 벽걸이 후크 인테리어 욕실 수건걸이 벽후크",
+      "category": {
+        "id": "living",
+        "name": "생활·욕실"
+      },
+      "price": {
+        "list": 16900,
+        "sale": 14900,
+        "discount": 2000,
+        "discount_percent": 12,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "달"
+      ],
+      "summary": "원목 달 모양 벽후크. 수건 하나 걸어 두어도 화장실이 한결 정돈됩니다.",
+      "tags": [
+        "후크",
+        "수건걸이",
+        "벽걸이",
+        "원목",
+        "달",
+        "인테리어",
+        "욕실"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13954896138",
+      "image": "assets/p13954896138.jpg",
+      "image_alt": "원목 달 모양 벽걸이 후크",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-05",
+      "sku": "13955799623",
+      "supplier_no": "66960706",
+      "name": "무타공 흡착식 욕실 안전손잡이",
+      "title": "노인 낙상방지 무타공 흡착식 욕실 안전손잡이 안전바",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 20900,
+        "sale": 16900,
+        "discount": 4000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 8000
+      },
+      "options": [
+        "화이트 그레이"
+      ],
+      "summary": "흡착식이라 못 없이 설치하는 낙상 방지 손잡이. 미끄러운 욕실이 걱정되는 부모님께.",
+      "tags": [
+        "안전손잡이",
+        "안전바",
+        "낙상",
+        "노인",
+        "어르신",
+        "실버",
+        "욕실",
+        "부모님선물",
+        "선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955799623",
+      "image": "assets/p13955799623.jpg",
+      "image_alt": "무타공 흡착식 욕실 안전손잡이",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-06",
+      "sku": "13955818208",
+      "supplier_no": "68103100",
+      "name": "바둑판 미끄럼방지 욕실매트",
+      "title": "바둑판 무늬 미끄럼방지 욕실매트 논슬립 흡착판식 발매트",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 16900,
+        "sale": 13900,
+        "discount": 3000,
+        "discount_percent": 18,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "흡착판이 바닥을 잡는 논슬립 매트. 물기 많은 욕실에서도 밀리지 않습니다.",
+      "tags": [
+        "욕실매트",
+        "미끄럼방지",
+        "논슬립",
+        "매트",
+        "발매트",
+        "실버",
+        "부모님선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955818208",
+      "image": "assets/p13955818208.jpg",
+      "image_alt": "바둑판 미끄럼방지 욕실매트",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-07",
+      "sku": "13955829299",
+      "supplier_no": "60208623",
+      "name": "코일 인테리어 욕실매트",
+      "title": "코일 인테리어 욕실매트 현관 주방 발매트",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 14900,
+        "sale": 11900,
+        "discount": 3000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 10000
+      },
+      "options": [
+        "자갈 40x60",
+        "테라조 40x60",
+        "유화석 40x60"
+      ],
+      "summary": "코일 타래가 먼지를 털어내는 인테리어 매트. 욕실·현관·주방 어디에나 놓입니다.",
+      "tags": [
+        "욕실매트",
+        "코일",
+        "인테리어",
+        "현관",
+        "주방",
+        "발매트",
+        "매트"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955829299",
+      "image": "assets/p13955829299.jpg",
+      "image_alt": "코일 인테리어 욕실매트",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-08",
+      "sku": "13955842309",
+      "supplier_no": "38514376",
+      "name": "일주일 알약케이스",
+      "title": "일주일 알약케이스 오전 오후 분리보관 약통",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 20900,
+        "sale": 16900,
+        "discount": 4000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "월요일부터 일요일까지, 오전·오후로 나눠 담는 일주일 약통. 드시는 약이 한눈에 들어옵니다.",
+      "tags": [
+        "알약케이스",
+        "약통",
+        "약",
+        "일주일",
+        "오전",
+        "오후",
+        "실버",
+        "어르신",
+        "부모님선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955842309",
+      "image": "assets/p13955842309.jpg",
+      "image_alt": "일주일 알약케이스",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-09",
+      "sku": "13955854502",
+      "supplier_no": "8269591",
+      "name": "OOU 4분할 알약케이스",
+      "title": "OOU 4분할 휴대용 여행용 알약케이스",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 10900,
+        "sale": 8900,
+        "discount": 2000,
+        "discount_percent": 18,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "오렌지",
+        "옐로우"
+      ],
+      "summary": "주머니에 들어가는 4칸 알약케이스. 여행이나 외출에 하루치만 챙기기 좋습니다.",
+      "tags": [
+        "알약케이스",
+        "약통",
+        "휴대용",
+        "여행용",
+        "4분할",
+        "실버"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955854502",
+      "image": "assets/p13955854502.jpg",
+      "image_alt": "OOU 4분할 알약케이스",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-10",
+      "sku": "13955864859",
+      "supplier_no": "61578359",
+      "name": "돋보기 손톱깎이",
+      "title": "노인 돋보기 손톱깎이 확대경 발톱니퍼",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 14900,
+        "sale": 11900,
+        "discount": 3000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 8000
+      },
+      "options": [
+        "그린"
+      ],
+      "summary": "돋보기 렌즈가 달린 손톱깎이. 눈이 어두워도 발톱까지 안전하게 깎을 수 있습니다.",
+      "tags": [
+        "손톱깎이",
+        "발톱깎이",
+        "돋보기",
+        "확대경",
+        "실버",
+        "어르신",
+        "부모님선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955864859",
+      "image": "assets/p13955864859.jpg",
+      "image_alt": "돋보기 손톱깎이",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-11",
+      "sku": "13955875453",
+      "supplier_no": "63382430",
+      "name": "틀니 보관함 세트",
+      "title": "틀니 보관함 세척 정리함 틀니통 세트",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 23900,
+        "sale": 19900,
+        "discount": 4000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "화이트",
+        "네이비",
+        "핑크"
+      ],
+      "summary": "틀니 세척과 보관을 한 번에. 뚜껑이 잠기는 틀니통 세트입니다.",
+      "tags": [
+        "틀니",
+        "보관함",
+        "틀니통",
+        "세척",
+        "실버",
+        "부모님선물",
+        "선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955875453",
+      "image": "assets/p13955875453.jpg",
+      "image_alt": "틀니 보관함 세트",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-12",
+      "sku": "13955907471",
+      "supplier_no": "41513486",
+      "name": "논슬립 변기 발판",
+      "title": "논슬립 변기 발판 화장실 발받침대 쾌변 도우미",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 17900,
+        "sale": 14900,
+        "discount": 3000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3300,
+        "island_surcharge": 9900
+      },
+      "options": [
+        "화이트",
+        "블랙",
+        "그레이"
+      ],
+      "summary": "발을 올리면 쾌변 자세가 됩니다. 논슬립 패드로 흔들림을 줄인 변기 발받침대.",
+      "tags": [
+        "변기",
+        "발판",
+        "발받침대",
+        "쾌변",
+        "화장실",
+        "실버",
+        "부모님선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955907471",
+      "image": "assets/p13955907471.jpg",
+      "image_alt": "논슬립 변기 발판",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-13",
+      "sku": "13955916122",
+      "supplier_no": "63882173",
+      "name": "70cm 롱 신발주걱",
+      "title": "70cm 롱 신발주걱 벽부착 구두주걱 신발헤라",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 15900,
+        "sale": 12900,
+        "discount": 3000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "70cm 롱 신발주걱. 허리를 굽히지 않고 서서 신발을 신습니다.",
+      "tags": [
+        "신발주걱",
+        "구두주걱",
+        "신발헤라",
+        "롱",
+        "실버",
+        "어르신",
+        "부모님선물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13955916122",
+      "image": "assets/p13955916122.jpg",
+      "image_alt": "70cm 롱 신발주걱",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-14",
+      "sku": "13956005809",
+      "supplier_no": "53600262",
+      "name": "벨벳 등받이 방석",
+      "title": "벨벳 등받이 방석 푹신한 의자 쿠션 방석",
+      "category": {
+        "id": "silver",
+        "name": "실버·시니어"
+      },
+      "price": {
+        "list": 20900,
+        "sale": 16900,
+        "discount": 4000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 9000
+      },
+      "options": [
+        "아이보리"
+      ],
+      "summary": "등을 받쳐 주는 벨벳 등받이 방석. 오래 앉아 있어도 허리가 덜 아픕니다.",
+      "tags": [
+        "방석",
+        "쿠션",
+        "등받이",
+        "벨벳",
+        "의자",
+        "실버"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956005809",
+      "image": "assets/p13956005809.jpg",
+      "image_alt": "벨벳 등받이 방석",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-15",
+      "sku": "13956016553",
+      "supplier_no": "69751269",
+      "name": "세라믹 슬로우 식기",
+      "title": "세라믹 손잡이 슬로우 식기 강아지 고양이 급체방지 밥그릇",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 25900,
+        "sale": 20900,
+        "discount": 5000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "핑크",
+        "블루"
+      ],
+      "summary": "손잡이가 달린 세라믹 슬로우 식기. 허겁지겁 먹는 아이의 급체를 줄여 줍니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "식기",
+        "밥그릇",
+        "슬로우",
+        "급체",
+        "세라믹",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956016553",
+      "image": "assets/p13956016553.jpg",
+      "image_alt": "세라믹 슬로우 식기",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-16",
+      "sku": "13956025153",
+      "supplier_no": "69743442",
+      "name": "슬로우피더 + 매트 세트",
+      "title": "슬로우 피더 식기 + 매트 스크래퍼 세트",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 15900,
+        "sale": 12900,
+        "discount": 3000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "슬로우 피더에 매트와 스크래퍼까지. 식탁 둘레가 깔끔해지는 세트입니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "식기",
+        "슬로우피더",
+        "매트",
+        "세트",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956025153",
+      "image": "assets/p13956025153.jpg",
+      "image_alt": "슬로우피더 + 매트 세트",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-17",
+      "sku": "13956033282",
+      "supplier_no": "63399708",
+      "name": "우드받침 도자기 식기",
+      "title": "우드받침 도자기 식기 강아지 고양이 위생그릇",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 20900,
+        "sale": 16900,
+        "discount": 4000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "우드 받침 위에 오른 도자기 식기. 위생적이고 집 안 인테리어에도 어울립니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "식기",
+        "도자기",
+        "우드반려동물",
+        "그릇",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956033282",
+      "image": "assets/p13956033282.jpg",
+      "image_alt": "우드받침 도자기 식기",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-18",
+      "sku": "13956045680",
+      "supplier_no": "41190704",
+      "name": "반려동물 숄더백 슬링백",
+      "title": "반려동물 숄더백 슬링백 강아지 이동가방",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 19900,
+        "sale": 15900,
+        "discount": 4000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 4000
+      },
+      "options": [
+        "블랙 S",
+        "스카이 S",
+        "옐로우 S"
+      ],
+      "summary": "가볍게 메는 반려동물 슬링백. 짧은 외출에 안고 다니기 편합니다.",
+      "tags": [
+        "강아지",
+        "이동가방",
+        "숄더백",
+        "슬링백",
+        "외출",
+        "산책",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956045680",
+      "image": "assets/p13956045680.jpg",
+      "image_alt": "반려동물 숄더백 슬링백",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-19",
+      "sku": "13956080117",
+      "supplier_no": "64327367",
+      "name": "투명돔 반려동물 이동가방",
+      "title": "투명돔 강아지 이동가방 고양이 캐리어 이동장",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 23900,
+        "sale": 19900,
+        "discount": 4000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 8000,
+        "island_surcharge": 15000
+      },
+      "options": [
+        "그레이",
+        "블루"
+      ],
+      "summary": "투명 돔으로 아이가 밖을 봅니다. 병원 갈 때도 안심되는 캐리어입니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "이동가방",
+        "캐리어",
+        "이동장",
+        "투명돔",
+        "외출",
+        "병원",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956080117",
+      "image": "assets/p13956080117.jpg",
+      "image_alt": "투명돔 반려동물 이동가방",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-20",
+      "sku": "13956091477",
+      "supplier_no": "65093252",
+      "name": "스테인리스 원클릭 빗",
+      "title": "스테인리스 원클릭 강아지 고양이 빗 펫브러시",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 15900,
+        "sale": 12900,
+        "discount": 3000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "원클릭펫브러쉬"
+      ],
+      "summary": "버튼 한 번에 털이 빠지는 원클릭 펫브러시. 빗질이 즐거워집니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "빗",
+        "브러시",
+        "털",
+        "펫브러시",
+        "반려동물",
+        "미용"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956091477",
+      "image": "assets/p13956091477.jpg",
+      "image_alt": "스테인리스 원클릭 빗",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-21",
+      "sku": "13956100684",
+      "supplier_no": "63851849",
+      "name": "풉백 디스펜서 1+1",
+      "title": "풉백 디스펜서 1+1 강아지 배변봉투 파우치",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 14900,
+        "sale": 11900,
+        "discount": 3000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "색상혼합 1+1"
+      ],
+      "summary": "가방에 거는 배변봉투 디스펜서 1+1. 산책 준비가 가벼워집니다.",
+      "tags": [
+        "강아지",
+        "배변봉투",
+        "배변",
+        "산책",
+        "풉백",
+        "디스펜서",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956100684",
+      "image": "assets/p13956100684.jpg",
+      "image_alt": "풉백 디스펜서 1+1",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-22",
+      "sku": "13956110908",
+      "supplier_no": "68312161",
+      "name": "X형 가슴 하네스",
+      "title": "X형 가슴 하네스 강아지 리드줄 산책줄",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 14900,
+        "sale": 11900,
+        "discount": 3000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 7000
+      },
+      "options": [
+        "그린 M",
+        "그린 L",
+        "그린 XL",
+        "퍼플 M",
+        "퍼플 L",
+        "퍼플 XL",
+        "다크브라운 M",
+        "다크브라운 L",
+        "다크브라운 XL"
+      ],
+      "summary": "몸에 감기는 X형 하네스. 산책할 때 빠져나올 틈이 없습니다.",
+      "tags": [
+        "강아지",
+        "하네스",
+        "가슴줄",
+        "산책",
+        "리드줄",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956110908",
+      "image": "assets/p13956110908.jpg",
+      "image_alt": "X형 가슴 하네스",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-23",
+      "sku": "13956119067",
+      "supplier_no": "67711239",
+      "name": "규조토 식기매트",
+      "title": "규조토 강아지 식기매트 80x50 반려동물 식탁매트",
+      "category": {
+        "id": "pet",
+        "name": "반려동물"
+      },
+      "price": {
+        "list": 17900,
+        "sale": 14900,
+        "discount": 3000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "규조토가 물기를 빨아들이는 식기매트. 밥 먹고 난 바닥이 젖지 않습니다.",
+      "tags": [
+        "강아지",
+        "고양이",
+        "식기매트",
+        "규조토",
+        "매트",
+        "반려동물"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956119067",
+      "image": "assets/p13956119067.jpg",
+      "image_alt": "규조토 식기매트",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-24",
+      "sku": "13956685016",
+      "supplier_no": "68243785",
+      "name": "국산 층간소음 놀이방매트 180X200",
+      "title": "국산 층간소음 놀이방매트 180X200cm 아기 놀이매트",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 77900,
+        "sale": 69900,
+        "discount": 8000,
+        "discount_percent": 10,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 8000
+      },
+      "options": [],
+      "summary": "180×200 대형 층간소음 놀이방매트. 아기가 뒹굴어도 아래집 걱정이 덜합니다.",
+      "tags": [
+        "아기",
+        "놀이방매트",
+        "매트",
+        "층간소음",
+        "유아",
+        "거실"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956685016",
+      "image": "assets/p13956685016.jpg",
+      "image_alt": "국산 층간소음 놀이방매트 180X200",
+      "in_stock": true,
+      "badge": "단독"
+    },
+    {
+      "id": "aiyt-25",
+      "sku": "13956701888",
+      "supplier_no": "59932118",
+      "name": "그리기 비치볼 10개",
+      "title": "그리기 비치볼 10개 투명 화이트 미술놀이 볼",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 30900,
+        "sale": 24900,
+        "discount": 6000,
+        "discount_percent": 19,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "직접 그려서 노는 투명 비치볼 10개. 미술놀이와 물놀이를 한 번에.",
+      "tags": [
+        "비치볼",
+        "그리기",
+        "미술놀이",
+        "물놀이",
+        "공",
+        "아기",
+        "완구",
+        "장난감"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956701888",
+      "image": "assets/p13956701888.jpg",
+      "image_alt": "그리기 비치볼 10개",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-26",
+      "sku": "13956712198",
+      "supplier_no": "70294816",
+      "name": "KC인증 호떡 슬라임 6개",
+      "title": "KC인증 호떡 슬라임 촉감놀이 6개 세트",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 24900,
+        "sale": 18900,
+        "discount": 6000,
+        "discount_percent": 24,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "KC 인증을 받은 호떡 슬라임 6개. 촉감놀이를 넉넉하게 즐깁니다.",
+      "tags": [
+        "슬라임",
+        "촉감놀이",
+        "장난감",
+        "완구",
+        "아기",
+        "크리스마스"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956712198",
+      "image": "assets/p13956712198.jpg",
+      "image_alt": "KC인증 호떡 슬라임 6개",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-27",
+      "sku": "13956725330",
+      "supplier_no": "35245476",
+      "name": "모찌 거위인형 50·90·130cm",
+      "title": "초대형 모찌 거위인형 오리인형 50/90/130cm",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 16900,
+        "sale": 12900,
+        "discount": 4000,
+        "discount_percent": 24,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [
+        "50cm",
+        "90cm (+3,000원)",
+        "130cm (+6,000원)"
+      ],
+      "summary": "안으면 폭신한 모찌 거위인형. 50·90·130cm 세 가지 크기로 옵니다.",
+      "tags": [
+        "거위인형",
+        "오리인형",
+        "인형",
+        "모찌",
+        "쿠션",
+        "아기",
+        "완구",
+        "선물",
+        "크리스마스"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956725330",
+      "image": "assets/p13956725330.jpg",
+      "image_alt": "모찌 거위인형 50·90·130cm",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-28",
+      "sku": "13956746282",
+      "supplier_no": "65866339",
+      "name": "유모차 방한장갑 핸드머프",
+      "title": "유모차 방한장갑 핸드머프 거치형",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 17900,
+        "sale": 14900,
+        "discount": 3000,
+        "discount_percent": 17,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "유모차에 거는 방한 핸드머프. 겨울 산책에 손이 시리지 않습니다.",
+      "tags": [
+        "유모차",
+        "방한장갑",
+        "핸드머프",
+        "겨울",
+        "산책",
+        "아기"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956746282",
+      "image": "assets/p13956746282.jpg",
+      "image_alt": "유모차 방한장갑 핸드머프",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-29",
+      "sku": "13956754223",
+      "supplier_no": "65752674",
+      "name": "미루 위드맘 장난감 정리함(대)",
+      "title": "미루 위드맘 장난감 정리함 캡형(대) 그레이",
+      "category": {
+        "id": "baby",
+        "name": "아기·완구"
+      },
+      "price": {
+        "list": 24900,
+        "sale": 21900,
+        "discount": 3000,
+        "discount_percent": 12,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 3000,
+        "island_surcharge": 5000
+      },
+      "options": [],
+      "summary": "미루 위드맘 대형 장난감 정리함. 장난감이 제자리를 찾습니다.",
+      "tags": [
+        "장난감",
+        "정리함",
+        "수납",
+        "아기",
+        "미루",
+        "위드맘"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956754223",
+      "image": "assets/p13956754223.jpg",
+      "image_alt": "미루 위드맘 장난감 정리함(대)",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-30",
+      "sku": "13956774354",
+      "supplier_no": "52007381",
+      "name": "뿌리방 고려홍삼차 50포",
+      "title": "뿌리방 고려홍삼차 50포 국내산 홍삼차 고형차 과립차 티백",
+      "category": {
+        "id": "food",
+        "name": "홍삼·식품"
+      },
+      "price": {
+        "list": 14900,
+        "sale": 11900,
+        "discount": 3000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 6000
+      },
+      "options": [],
+      "summary": "국산 홍삼을 과립으로 담은 50포 홍삼차. 뜨거운 물만 부으면 됩니다.",
+      "tags": [
+        "홍삼",
+        "홍삼차",
+        "차",
+        "건강",
+        "식품",
+        "부모님선물",
+        "선물",
+        "국산"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956774354",
+      "image": "assets/p13956774354.jpg",
+      "image_alt": "뿌리방 고려홍삼차 50포",
+      "in_stock": true,
+      "badge": ""
+    },
+    {
+      "id": "aiyt-31",
+      "sku": "13956784131",
+      "supplier_no": "67913545",
+      "name": "6년 고려홍삼젤리 200g×4",
+      "title": "6년 고려홍삼젤리 200g x 4봉지 총 800g 국산 홍삼젤리",
+      "category": {
+        "id": "food",
+        "name": "홍삼·식품"
+      },
+      "price": {
+        "list": 19900,
+        "sale": 15900,
+        "discount": 4000,
+        "discount_percent": 20,
+        "currency": "KRW"
+      },
+      "shipping": {
+        "fee": 0,
+        "free": true,
+        "carrier": "CJ대한통운",
+        "jeju_surcharge": 4000,
+        "island_surcharge": 6000
+      },
+      "options": [],
+      "summary": "6년 고려홍삼젤리 200g 네 봉. 씹어 먹는 홍삼이라 간편합니다.",
+      "tags": [
+        "홍삼",
+        "홍삼젤리",
+        "젤리",
+        "건강",
+        "식품",
+        "부모님선물",
+        "선물",
+        "국산"
+      ],
+      "url": "https://smartstore.naver.com/utongkroup/products/13956784131",
+      "image": "assets/p13956784131.jpg",
+      "image_alt": "6년 고려홍삼젤리 200g×4",
+      "in_stock": true,
+      "badge": ""
+    }
+  ]
+}

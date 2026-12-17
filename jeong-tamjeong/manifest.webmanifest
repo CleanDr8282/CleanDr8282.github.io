@@ -1,0 +1,19 @@
+{
+  "name": "정탐정 - 비밀 고민 상담소",
+  "short_name": "정탐정",
+  "description": "부부·이성·가족·금전 고민, 100% 비밀보장 상담. 가명 상담 가능. 합법적 사실확인 범위 안에서 안내합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/jeong-tamjeong/",
+  "scope": "/jeong-tamjeong/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1726",
+  "theme_color": "#0e1726",
+  "categories": ["lifestyle", "health"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

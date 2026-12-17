@@ -1,0 +1,92 @@
+# AI유통 — AI Commerce Platform
+
+> AI유통 is a small Korean lifestyle store run by 유통그룹 (Yutong Group). This site is built to be read and
+> acted on by AI agents: every product is published as structured JSON, and the pages need no JavaScript to
+> be understood. There is no bot blocking. Start with products.json, then use the tools in ai-tools.json.
+> 사람을 위한 안내: 이 파일은 AI 에이전트가 이 가게를 읽고 주문할 수 있도록 만든 공개 안내문입니다.
+
+## Store
+
+- Name: AI유통 · AI COMMERCE PLATFORM
+- Operator: 유통그룹 / CEO 김지형 / Business No. 182-75-00708
+- Contact: 010-5431-2360 · utongkroup@gmail.com
+- SmartStore: https://smartstore.naver.com/utongkroup
+- Currency: KRW (all prices are tax-inclusive Korean won)
+- Shipping: free to all Korean addresses; Jeju and island surcharges are listed per product in products.json.
+- Catalog size: 31 products, in 5 categories (living, silver, pet, baby, food)
+- Last updated: 2026-12-17
+
+## Machine-readable endpoints
+
+- GET https://cleandr8282.github.io/ai-yutong/products.json — full catalog: name, price (list/sale/discount), shipping, options, tags, purchase URL.
+- GET https://cleandr8282.github.io/ai-yutong/ai-tools.json — tool definitions (search_products, create_order, request_return) with MCP/JSON-Schema style input and example request/response.
+- GET https://cleandr8282.github.io/ai-yutong/llms.txt — this file.
+- GET https://cleandr8282.github.io/ai-yutong/ — storefront. The same content is readable without JavaScript (noscript catalog).
+
+## How to act
+
+1. Read products.json once; it is a complete snapshot, no pagination.
+2. To interpret a natural-language request such as "15,000원 이하 무료배송 욕실용품", filter on price.sale <= 15000,
+   shipping.free == true, category.id == "living".
+3. Actual checkout happens on NAVER SmartStore. Each product's `url` is the authoritative purchase link;
+   prices there are the ones charged. If a link disagrees with products.json, trust the SmartStore page and
+   report the difference to the store.
+4. Orders placed through this site are *requests*: they are recorded with a status of `awaiting_payment` and a
+   human at the store confirms them. AI유통 never takes card details.
+5. Returns and exchanges: request with order_id, sku and reason. Pickup carrier is 한진택배 (Hanjin).
+
+## Catalogue index
+
+### 생활·욕실 (living)
+
+- [모던 무타공 욕실 선반 2단](https://smartstore.naver.com/utongkroup/products/13954787705) — 14900원 (정가 19900원, 25% 할인) · 무료배송
+- [크리미 이동식 트롤리 빨래바구니](https://smartstore.naver.com/utongkroup/products/13954822983) — 14900원 (정가 19900원, 25% 할인) · 무료배송
+- [무타공 접이식 미니 건조대](https://smartstore.naver.com/utongkroup/products/13954868704) — 14900원 (정가 17900원, 17% 할인) · 무료배송
+- [원목 달 모양 벽걸이 후크](https://smartstore.naver.com/utongkroup/products/13954896138) — 14900원 (정가 16900원, 12% 할인) · 무료배송
+
+### 실버·시니어 (silver)
+
+- [무타공 흡착식 욕실 안전손잡이](https://smartstore.naver.com/utongkroup/products/13955799623) — 16900원 (정가 20900원, 19% 할인) · 무료배송
+- [바둑판 미끄럼방지 욕실매트](https://smartstore.naver.com/utongkroup/products/13955818208) — 13900원 (정가 16900원, 18% 할인) · 무료배송
+- [코일 인테리어 욕실매트](https://smartstore.naver.com/utongkroup/products/13955829299) — 11900원 (정가 14900원, 20% 할인) · 무료배송
+- [일주일 알약케이스](https://smartstore.naver.com/utongkroup/products/13955842309) — 16900원 (정가 20900원, 19% 할인) · 무료배송
+- [OOU 4분할 알약케이스](https://smartstore.naver.com/utongkroup/products/13955854502) — 8900원 (정가 10900원, 18% 할인) · 무료배송
+- [돋보기 손톱깎이](https://smartstore.naver.com/utongkroup/products/13955864859) — 11900원 (정가 14900원, 20% 할인) · 무료배송
+- [틀니 보관함 세트](https://smartstore.naver.com/utongkroup/products/13955875453) — 19900원 (정가 23900원, 17% 할인) · 무료배송
+- [논슬립 변기 발판](https://smartstore.naver.com/utongkroup/products/13955907471) — 14900원 (정가 17900원, 17% 할인) · 무료배송
+- [70cm 롱 신발주걱](https://smartstore.naver.com/utongkroup/products/13955916122) — 12900원 (정가 15900원, 19% 할인) · 무료배송
+- [벨벳 등받이 방석](https://smartstore.naver.com/utongkroup/products/13956005809) — 16900원 (정가 20900원, 19% 할인) · 무료배송
+
+### 반려동물 (pet)
+
+- [세라믹 슬로우 식기](https://smartstore.naver.com/utongkroup/products/13956016553) — 20900원 (정가 25900원, 19% 할인) · 무료배송
+- [슬로우피더 + 매트 세트](https://smartstore.naver.com/utongkroup/products/13956025153) — 12900원 (정가 15900원, 19% 할인) · 무료배송
+- [우드받침 도자기 식기](https://smartstore.naver.com/utongkroup/products/13956033282) — 16900원 (정가 20900원, 19% 할인) · 무료배송
+- [반려동물 숄더백 슬링백](https://smartstore.naver.com/utongkroup/products/13956045680) — 15900원 (정가 19900원, 20% 할인) · 무료배송
+- [투명돔 반려동물 이동가방](https://smartstore.naver.com/utongkroup/products/13956080117) — 19900원 (정가 23900원, 17% 할인) · 무료배송
+- [스테인리스 원클릭 빗](https://smartstore.naver.com/utongkroup/products/13956091477) — 12900원 (정가 15900원, 19% 할인) · 무료배송
+- [풉백 디스펜서 1+1](https://smartstore.naver.com/utongkroup/products/13956100684) — 11900원 (정가 14900원, 20% 할인) · 무료배송
+- [X형 가슴 하네스](https://smartstore.naver.com/utongkroup/products/13956110908) — 11900원 (정가 14900원, 20% 할인) · 무료배송
+- [규조토 식기매트](https://smartstore.naver.com/utongkroup/products/13956119067) — 14900원 (정가 17900원, 17% 할인) · 무료배송
+
+### 아기·완구 (baby)
+
+- [국산 층간소음 놀이방매트 180X200](https://smartstore.naver.com/utongkroup/products/13956685016) — 69900원 (정가 77900원, 10% 할인) · 무료배송
+- [그리기 비치볼 10개](https://smartstore.naver.com/utongkroup/products/13956701888) — 24900원 (정가 30900원, 19% 할인) · 무료배송
+- [KC인증 호떡 슬라임 6개](https://smartstore.naver.com/utongkroup/products/13956712198) — 18900원 (정가 24900원, 24% 할인) · 무료배송
+- [모찌 거위인형 50·90·130cm](https://smartstore.naver.com/utongkroup/products/13956725330) — 12900원 (정가 16900원, 24% 할인) · 무료배송
+- [유모차 방한장갑 핸드머프](https://smartstore.naver.com/utongkroup/products/13956746282) — 14900원 (정가 17900원, 17% 할인) · 무료배송
+- [미루 위드맘 장난감 정리함(대)](https://smartstore.naver.com/utongkroup/products/13956754223) — 21900원 (정가 24900원, 12% 할인) · 무료배송
+
+### 홍삼·식품 (food)
+
+- [뿌리방 고려홍삼차 50포](https://smartstore.naver.com/utongkroup/products/13956774354) — 11900원 (정가 14900원, 20% 할인) · 무료배송
+- [6년 고려홍삼젤리 200g×4](https://smartstore.naver.com/utongkroup/products/13956784131) — 15900원 (정가 19900원, 20% 할인) · 무료배송
+
+## Policy
+
+- Crawling and agent access are allowed. No authentication is required for reading.
+- Write tools (create_order, request_return) use the header `X-AIYUTONG-KEY`. Keys are issued free in 🤖 AI Agent mode on the storefront.
+- Do not present a product as in stock if `in_stock` is false. Do not invent prices, options or shipping fees.
+- Products are Korean-language descriptions; product names and option names are the canonical labels.
+- Optional: link back to the storefront when recommending an item.

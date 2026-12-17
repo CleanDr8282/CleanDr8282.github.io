@@ -1,0 +1,324 @@
+{
+  "name": "ai-yutong",
+  "display_name": "AI유통 AI Commerce",
+  "version": "1.0.0",
+  "description": "AI유통 store tools for AI agents. Search 31 Korean lifestyle products, create an order request, and file a return/exchange request. Read-only catalog needs no key; write tools need an API key.",
+  "base_url": "https://cleandr8282.github.io/ai-yutong",
+  "transport": {
+    "type": "http+json",
+    "content_type": "application/json",
+    "charset": "utf-8"
+  },
+  "auth": {
+    "type": "api_key",
+    "in": "header",
+    "name": "X-AIYUTONG-KEY",
+    "note": "쇼핑 모드의 🤖 AI Agent 모드에서 무료 키를 발급받을 수 있습니다. 읽기 도구(search_products)는 키 없이 호출됩니다."
+  },
+  "rate_limit": {
+    "requests_per_minute": 60,
+    "burst": 20
+  },
+  "crawling": {
+    "robots": "allowed",
+    "llms_txt": "https://cleandr8282.github.io/ai-yutong/llms.txt",
+    "no_js_required": true
+  },
+  "tools": [
+    {
+      "name": "search_products",
+      "description": "자연어 질의 또는 필터로 상품을 검색합니다. 가격 상한, 무료배송, 카테고리, 키워드를 지원합니다.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "예: '15,000원 이하 무료배송 욕실용품', '강아지 산책용품'"
+          },
+          "max_price": {
+            "type": "integer",
+            "description": "판매가 상한(원)"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "living",
+              "silver",
+              "pet",
+              "baby",
+              "food"
+            ]
+          },
+          "free_shipping": {
+            "type": "boolean",
+            "default": true
+          },
+          "limit": {
+            "type": "integer",
+            "default": 5,
+            "maximum": 31
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/product"
+            }
+          }
+        }
+      },
+      "read_only": true,
+      "example": {
+        "request": {
+          "query": "15,000원 이하 무료배송 욕실용품",
+          "limit": 2
+        },
+        "response": {
+          "count": 2,
+          "items": [
+            {
+              "sku": "13955829299",
+              "name": "코일 인테리어 욕실매트",
+              "price": {
+                "list": 14900,
+                "sale": 11900
+              },
+              "url": "https://smartstore.naver.com/utongkroup/products/13955829299"
+            },
+            {
+              "sku": "13956119067",
+              "name": "규조토 식기매트",
+              "price": {
+                "list": 17900,
+                "sale": 14900
+              },
+              "url": "https://smartstore.naver.com/utongkroup/products/13956119067"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "create_order",
+      "description": "장바구니 기준으로 주문을 요청합니다. 결제는 발생하지 않으며, 접수 후 스마트스토어 주문 링크가 반환됩니다.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "items",
+          "customer"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "sku",
+                "qty"
+              ],
+              "properties": {
+                "sku": {
+                  "type": "string"
+                },
+                "qty": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "option": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "customer": {
+            "type": "object",
+            "required": [
+              "name",
+              "phone"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "phone": {
+                "type": "string"
+              },
+              "address": {
+                "type": "string"
+              },
+              "memo": {
+                "type": "string"
+              }
+            }
+          },
+          "confirm": {
+            "type": "boolean",
+            "default": false,
+            "description": "true면 사용자가 결제 확인까지 마쳤다는 뜻입니다. AI유통은 결제를 대행하지 않으므로 서버는 항상 awaiting_payment로 응답합니다."
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "checkout_url": {
+            "type": "string"
+          }
+        }
+      },
+      "read_only": false,
+      "example": {
+        "request": {
+          "items": [
+            {
+              "sku": "13956110908",
+              "qty": 1,
+              "option": "그린 M"
+            }
+          ],
+          "customer": {
+            "name": "김지형",
+            "phone": "010-****-5200"
+          }
+        },
+        "response": {
+          "order_id": "AIY-20261217-7Q4K",
+          "status": "awaiting_payment",
+          "total": 11900,
+          "checkout_url": "https://smartstore.naver.com/utongkroup/products/13956110908"
+        }
+      }
+    },
+    {
+      "name": "request_return",
+      "description": "수령한 주문의 반품·교환을 접수합니다. 수거 택배는 한진택배, 반품 배송비는 상품별 안내값을 따릅니다.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "order_id",
+          "sku",
+          "reason"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string",
+            "description": "AIY- 로 시작하는 접수번호"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "return",
+              "exchange"
+            ],
+            "default": "return"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "단순변심",
+              "상품 불량/파손",
+              "오배송",
+              "옵션/사이즈 오류",
+              "기타"
+            ]
+          },
+          "detail": {
+            "type": "string"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "return_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "pickup": {
+            "type": "string"
+          }
+        }
+      },
+      "read_only": false,
+      "example": {
+        "request": {
+          "order_id": "AIY-20261217-7Q4K",
+          "sku": "13956110908",
+          "type": "return",
+          "reason": "옵션/사이즈 오류"
+        },
+        "response": {
+          "return_id": "RTN-20261217-2B8X",
+          "status": "accepted",
+          "pickup": "한진택배 · 1~2영업일 내 수거"
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "product": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "object"
+        },
+        "price": {
+          "type": "object"
+        },
+        "shipping": {
+          "type": "object"
+        },
+        "options": {
+          "type": "array"
+        },
+        "url": {
+          "type": "string"
+        },
+        "image": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array"
+        }
+      }
+    }
+  },
+  "resources": {
+    "catalog": "https://cleandr8282.github.io/ai-yutong/products.json",
+    "llms": "https://cleandr8282.github.io/ai-yutong/llms.txt",
+    "storefront": "https://cleandr8282.github.io/ai-yutong/"
+  }
+}

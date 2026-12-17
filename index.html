@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="naver-site-verification" content="40258d506accbd0280223e398fa545ac1097808c" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0f9d8a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="청소박사">
+<meta name="description" content="대전 전 지역 원룸·투룸 전문 청소, 폐기물 처리, 생활 심부름 — 원룸투룸 청소박사 간편 예약">
+<title>원룸투룸 청소박사 | 대전 전 지역 맞춤 청소·폐기물·심부름</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<style>
+  :root {
+    --bg: #f4f7f6;
+    --surface: #ffffff;
+    --surface-2: #eef5f3;
+    --ink: #132226;
+    --ink-soft: #4e6369;
+    --ink-muted: #7b9096;
+    --line: #dce7e4;
+    --accent: #0f9d8a;
+    --accent-dark: #0a7b6c;
+    --accent-soft: #e3f6f2;
+    --navy: #142b3b;
+    --warn-soft: #fef3c7;
+    --danger: #dc2626;
+    --shadow: 0 6px 24px rgba(19, 34, 38, 0.06);
+    --radius: 16px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1719;
+      --surface: #172226;
+      --surface-2: #1f2e33;
+      --ink: #edf4f2;
+      --ink-soft: #b2c5c9;
+      --ink-muted: #7c9297;
+      --line: #283a40;
+      --accent: #22c1aa;
+      --accent-dark: #18a590;
+      --accent-soft: rgba(34, 193, 170, 0.14);
+      --navy: #0a1216;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 16px 16px calc(36px + env(safe-area-inset-bottom));
+  }
+
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #164854 60%, #0f7b72 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 24px 22px;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -36px;
+    top: -36px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(34,193,170,0.32), transparent 70%);
+    pointer-events: none;
+  }
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .area-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .hero-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #22c1aa;
+    color: #07221e;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 7px 13px;
+    border-radius: 999px;
+  }
+  .hero h1 {
+    margin: 0 0 6px;
+    font-family: "Do Hyeon", "Pretendard", sans-serif;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+  .hero p {
+    margin: 0;
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 820px) {
+    .main-grid {
+      grid-template-columns: 1.28fr 0.92fr;
+      align-items: start;
+    }
+    .sticky-col {
+      position: sticky;
+      top: 16px;
+    }
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+  }
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .sec-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .sec-sub {
+    font-size: 12px;
+    color: var(--ink-muted);
+    font-weight: 500;
+  }
+
+  .strength-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 520px) {
+    .strength-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .strength-item {
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 12px 13px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .strength-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+  .strength-item strong { display: block; font-size: 13.5px; margin-bottom: 2px; }
+  .strength-item span { display: block; font-size: 12px; color: var(--ink-soft); line-height: 1.4; }
+
+  .service-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 560px) {
+    .service-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  .svc-btn {
+    text-align: left;
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    cursor: pointer;
+    color: var(--ink);
+    font-family: inherit;
+    transition: border-color 0.15s, background 0.15s, transform 0.1s;
+  }
+  .svc-btn:active { transform: scale(0.98); }
+  .svc-btn.active { border-color: var(--accent); background: var(--accent-soft); }
+  .svc-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+  .svc-emoji { font-size: 21px; line-height: 1; }
+  .svc-check {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    border: 1.5px solid var(--line);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 800;
+    color: transparent;
+  }
+  .svc-btn.active .svc-check { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .svc-name { display: block; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .svc-desc { display: block; font-size: 11.5px; color: var(--ink-soft); line-height: 1.35; }
+
+  .tip-banner {
+    margin-top: 10px;
+    background: var(--warn-soft);
+    color: var(--ink);
+    border-radius: 11px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    display: none;
+  }
+  .tip-banner.show { display: block; }
+
+  .group-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    margin: 14px 0 7px;
+    display: block;
+  }
+  .group-label:first-child { margin-top: 0; }
+
+  .chip-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .chip {
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-soft);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+  .chip.active { border-color: var(--accent); background: var(--accent); color: #fff; }
+
+  .field-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 520px) { .field-row.two { grid-template-columns: 1fr 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 11px; }
+  .field:last-child { margin-bottom: 0; }
+  .field label { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+  .req { color: var(--accent); }
+
+  input[type="text"],
+  input[type="tel"],
+  input[type="date"],
+  select,
+  textarea {
+    width: 100%;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: 12px;
+    padding: 11px 12px;
+    font-size: 14.5px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+  textarea { min-height: 92px; resize: vertical; }
+
+  .quick-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; }
+  .qtag {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .summary-box {
+    background: var(--surface-2);
+    border-radius: 13px;
+    padding: 14px;
+    font-size: 13.5px;
+    margin-bottom: 12px;
+  }
+  .sum-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 5px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .sum-row:last-child { border-bottom: none; }
+  .sum-k { color: var(--ink-muted); flex-shrink: 0; font-weight: 600; }
+  .sum-v { color: var(--ink); text-align: right; font-weight: 600; word-break: break-word; }
+
+  .error-msg {
+    color: var(--danger);
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: none;
+  }
+  .error-msg.show { display: block; }
+
+  .btn-primary {
+    width: 100%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 700;
+    padding: 14px 16px;
+    border-radius: 13px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(15, 157, 138, 0.28);
+  }
+  .btn-primary:disabled { opacity: 0.65; cursor: wait; }
+
+  .btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 9px; }
+  .btn-sub {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 11px 10px;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+
+  .faq-list { display: flex; flex-direction: column; gap: 8px; }
+  .faq-item { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: var(--surface);
+    color: var(--ink);
+    border: none;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .faq-a {
+    display: none;
+    padding: 0 14px 12px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .faq-item.open .faq-a { display: block; }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+  .faq-arrow { transition: transform 0.15s; color: var(--ink-muted); font-size: 12px; }
+
+  .history-list { display: flex; flex-direction: column; gap: 8px; }
+  .hist-item {
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 11px 13px;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .hist-del { border: none; background: transparent; color: var(--ink-muted); font-size: 12px; cursor: pointer; padding: 2px 6px; }
+
+  .biz-card { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .biz-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px;
+    background: var(--surface-2);
+    border-radius: 11px;
+    font-size: 13.5px;
+  }
+  .biz-row a { color: var(--accent); font-weight: 700; text-decoration: none; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(24px + env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(20px);
+    background: var(--navy);
+    color: #fff;
+    padding: 11px 16px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 90;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    z-index: 100;
+  }
+  .modal-bg.show { display: flex; }
+  .modal {
+    background: var(--surface);
+    border-radius: 20px;
+    max-width: 440px;
+    width: 100%;
+    padding: 22px 20px;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.28);
+  }
+  .modal h3 { margin: 0 0 6px; font-size: 19px; }
+  .modal p { margin: 0 0 14px; font-size: 13.5px; color: var(--ink-soft); }
+  .modal-pre {
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 12.5px;
+    white-space: pre-wrap;
+    max-height: 220px;
+    overflow-y: auto;
+    margin-bottom: 14px;
+    color: var(--ink);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <span class="area-pill">📍 대전광역시 전 지역 방문</span>
+      <a class="hero-call" href="tel:010-8676-2942">📞 010-8676-2942</a>
+    </div>
+    <h1>원룸투룸 청소박사</h1>
+    <p>화장실·주방·거실 청소부터 폐기물 처리·생활 심부름까지, 대전 자취방·원룸·투룸 맞춤 케어</p>
+  </header>
+
+  <div class="main-grid">
+    <div class="col">
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">✨ 왜 「원룸투룸 청소박사」일까요?</h2>
+          <span class="sec-sub">대전 특화 홈케어</span>
+        </div>
+        <div class="strength-grid">
+          <div class="strength-item">
+            <div class="strength-icon">🏠</div>
+            <div>
+              <strong>원룸·투룸 전문 노하우</strong>
+              <span>자취방·빌라·오피스텔 구조에 딱 맞춰 좁은 틈새와 배수구까지 꼼꼼하게 케어합니다.</span>
+            </div>
+          </div>
+          <div class="strength-item">
+            <div class="strength-icon">💬</div>
+            <div>
+              <strong>필요한 구역만 투명 견적</strong>
+              <span>원하는 항목만 골라 요청하세요. 사전 안내 없는 현장 추가금은 받지 않습니다.</span>
+            </div>
+          </div>
+          <div class="strength-item">
+            <div class="strength-icon">🧴</div>
+            <div>
+              <strong>전문 장비·살균 약품 지참</strong>
+              <span>세제·도구 준비 없이 몸만 계시면 됩니다. 곰팡이·기름때 제거 후 살균 마무리까지!</span>
+            </div>
+          </div>
+          <div class="strength-item">
+            <div class="strength-icon">🚚</div>
+            <div>
+              <strong>청소 + 폐기물 + 심부름 한 번에</strong>
+              <span>청소 후 나온 쓰레기 배출과 생활 심부름까지 한 번의 예약으로 해결합니다.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">🧹 원하는 서비스 선택</h2>
+          <span class="sec-sub">중복 선택 가능</span>
+        </div>
+        <div class="service-grid" id="serviceGrid">
+          <button type="button" class="svc-btn" data-service="화장실청소">
+            <div class="svc-top"><span class="svc-emoji">🚿</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">화장실청소</span>
+            <span class="svc-desc">물때·곰팡이·변기·세면대·배수구 살균</span>
+          </button>
+          <button type="button" class="svc-btn" data-service="주방청소">
+            <div class="svc-top"><span class="svc-emoji">🍳</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">주방청소</span>
+            <span class="svc-desc">후드 기름때·가스/인덕션·싱크대</span>
+          </button>
+          <button type="button" class="svc-btn" data-service="거실청소">
+            <div class="svc-top"><span class="svc-emoji">🛋️</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">거실청소</span>
+            <span class="svc-desc">바닥·창틀 먼지·걸레질·표면 정돈</span>
+          </button>
+          <button type="button" class="svc-btn" data-service="폐기물처리">
+            <div class="svc-top"><span class="svc-emoji">🗑️</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">폐기물처리</span>
+            <span class="svc-desc">생활쓰레기·분리수거·소형 가구 배출</span>
+          </button>
+          <button type="button" class="svc-btn" data-service="심부름">
+            <div class="svc-top"><span class="svc-emoji">🏃</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">심부름</span>
+            <span class="svc-desc">생필품 구매·택배/서류 전달·정리</span>
+          </button>
+          <button type="button" class="svc-btn" data-service="기타">
+            <div class="svc-top"><span class="svc-emoji">✨</span><span class="svc-check">✓</span></div>
+            <span class="svc-name">기타</span>
+            <span class="svc-desc">냉장고/세탁기·베란다·입주 맞춤</span>
+          </button>
+        </div>
+        <div class="tip-banner" id="wasteTip">
+          💡 <strong>폐기물처리 안내:</strong> 대형폐기물은 관할 구청 스티커(또는 폐기물 앱 접수) 여부에 따라 비용이 달라집니다. 아래 추가요청사항에 품목과 대략적인 양을 적어 주세요!
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">🔍 우리 집 환경 체크</h2>
+          <span class="sec-sub">정확한 견적과 준비를 위해</span>
+        </div>
+
+        <span class="group-label">주거 형태</span>
+        <div class="chip-row" data-group="roomType">
+          <button type="button" class="chip active" data-val="원룸">원룸</button>
+          <button type="button" class="chip" data-val="1.5룸">1.5룸</button>
+          <button type="button" class="chip" data-val="투룸">투룸</button>
+          <button type="button" class="chip" data-val="오피스텔·빌라">오피스텔·빌라</button>
+        </div>
+
+        <span class="group-label">엘리베이터 / 주차</span>
+        <div class="chip-row" data-group="elevator">
+          <button type="button" class="chip active" data-val="엘리베이터 있음">엘리베이터 있음</button>
+          <button type="button" class="chip" data-val="계단(엘베 없음)">계단(엘베 없음)</button>
+        </div>
+        <div class="chip-row" data-group="parking" style="margin-top:7px">
+          <button type="button" class="chip active" data-val="주차 가능">주차 가능</button>
+          <button type="button" class="chip" data-val="주차 불가·협소">주차 불가·협소</button>
+        </div>
+
+        <span class="group-label">현재 상태 / 반려동물</span>
+        <div class="chip-row" data-group="condition">
+          <button type="button" class="chip active" data-val="일반 생활청소">일반 생활청소</button>
+          <button type="button" class="chip" data-val="집중 케어(오염 심함)">집중 케어</button>
+          <button type="button" class="chip" data-val="이사·입주 청소">이사·입주 청소</button>
+        </div>
+        <div class="chip-row" data-group="pet" style="margin-top:7px">
+          <button type="button" class="chip active" data-val="반려동물 없음">반려동물 없음</button>
+          <button type="button" class="chip" data-val="반려동물 있음">반려동물 있음</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">📅 방문 일자 &amp; 고객 정보</h2>
+          <span class="sec-sub">대전 전 지역</span>
+        </div>
+
+        <div class="field-row two">
+          <div class="field">
+            <label for="svcDate">서비스 희망일 <span class="req">*</span></label>
+            <input type="date" id="svcDate">
+          </div>
+          <div class="field">
+            <label for="svcTime">희망 시간대</label>
+            <select id="svcTime">
+              <option value="시간 협의">시간 협의 (가장 빠른 시간)</option>
+              <option value="오전 (09:00~12:00)">오전 (09:00~12:00)</option>
+              <option value="오후 (13:00~17:00)">오후 (13:00~17:00)</option>
+              <option value="저녁 (17:00~20:00)">저녁 (17:00~20:00)</option>
+            </select>
+          </div>
+        </div>
+        <div class="chip-row" style="margin-bottom:14px">
+          <button type="button" class="qtag" id="btnToday">오늘</button>
+          <button type="button" class="qtag" id="btnTomorrow">내일</button>
+          <button type="button" class="qtag" id="btnWeekend">이번 주말</button>
+        </div>
+
+        <div class="field-row two">
+          <div class="field">
+            <label for="custName">성명 <span class="req">*</span></label>
+            <input type="text" id="custName" placeholder="홍길동">
+          </div>
+          <div class="field">
+            <label for="custPhone">연락처 <span class="req">*</span></label>
+            <input type="tel" id="custPhone" placeholder="010-0000-0000" maxlength="13">
+          </div>
+        </div>
+
+        <div class="field-row two">
+          <div class="field">
+            <label for="custDistrict">대전 지역(구) <span class="req">*</span></label>
+            <select id="custDistrict">
+              <option value="대전 유성구">대전 유성구</option>
+              <option value="대전 서구">대전 서구</option>
+              <option value="대전 중구">대전 중구</option>
+              <option value="대전 동구">대전 동구</option>
+              <option value="대전 대덕구">대전 대덕구</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="custAddr">상세주소 <span class="req">*</span></label>
+            <input type="text" id="custAddr" placeholder="동·도로명 및 건물명/호수">
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:4px">
+          <label for="custNote">추가 요청사항 &amp; 궁금한 점</label>
+          <textarea id="custNote" placeholder="예) 화장실 타일 곰팡이 집중 제거 부탁드려요. 현관 비번은 전화 시 알려드릴게요."></textarea>
+          <div class="quick-tags">
+            <button type="button" class="qtag" data-add="곰팡이·물때 집중 제거">+ 곰팡이 집중</button>
+            <button type="button" class="qtag" data-add="분리수거·쓰레기 배출 포함">+ 쓰레기 배출</button>
+            <button type="button" class="qtag" data-add="방문 30분 전 연락 부탁드립니다">+ 방문 전 연락</button>
+            <button type="button" class="qtag" data-add="비대면 진행 희망(출입방법 별도 안내)">+ 비대면 희망</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col sticky-col">
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">📋 서비스 요청 요약</h2>
+          <span class="sec-sub">실시간 미리보기</span>
+        </div>
+
+        <div class="summary-box">
+          <div class="sum-row"><span class="sum-k">선택 서비스</span><span class="sum-v" id="sumServices">아직 선택 안 함</span></div>
+          <div class="sum-row"><span class="sum-k">희망 일시</span><span class="sum-v" id="sumDate">-</span></div>
+          <div class="sum-row"><span class="sum-k">공간/환경</span><span class="sum-v" id="sumEnv">원룸 · 엘베 있음 · 주차 가능</span></div>
+          <div class="sum-row"><span class="sum-k">고객 정보</span><span class="sum-v" id="sumCust">성함/연락처/주소 입력 전</span></div>
+          <div class="sum-row"><span class="sum-k">요청사항</span><span class="sum-v" id="sumNote">없음</span></div>
+        </div>
+
+        <div class="error-msg" id="errorMsg"></div>
+
+        <button type="button" class="btn-primary" id="btnSubmit">✅ 서비스 요청 바로 접수하기</button>
+
+        <div class="btn-grid">
+          <button type="button" class="btn-sub" id="btnCopy">📋 신청서 복사</button>
+          <a class="btn-sub" id="btnMail" href="mailto:hoodnavor@gmail.com">✉️ 메일 앱으로 보내기</a>
+          <a class="btn-sub" href="tel:010-8676-2942" style="grid-column: 1 / -1;">📞 바로 전화 상담 (010-8676-2942)</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">💡 자주 묻는 질문</h2>
+          <span class="sec-sub">예약 전 확인</span>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>세제나 청소 도구를 집에 준비해 둬야 하나요?</span><span class="faq-arrow">▼</span></button>
+            <div class="faq-a">아니요! 기본 세제·살균 약품·청소 장비는 모두 박사가 직접 지참해 방문합니다. (단, 고객님 댁의 개인 청소기 사용을 원하시면 미리 말씀해 주세요.)</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>비용과 예상 시간은 언제 확정되나요?</span><span class="faq-arrow">▼</span></button>
+            <div class="faq-a">요청서를 접수해 주시면 선택하신 항목과 공간 정보(원룸/투룸·오염도)를 바탕으로 전화 또는 문자로 예상 소요 시간과 확정 견적을 먼저 안내해 드립니다.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>폐기물 처리는 어디까지 해주시나요?</span><span class="faq-arrow">▼</span></button>
+            <div class="faq-a">일반 생활쓰레기·분리수거 정리부터 소형 가전·가구 지정 장소 배출까지 도와드립니다. 대형폐기물은 구청 스티커 부착 여부에 따라 안내해 드려요.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>집을 비우고 비대면으로도 맡길 수 있나요?</span><span class="faq-arrow">▼</span></button>
+            <div class="faq-a">네, 가능합니다. 출입 방법을 전화로 알려 주시면 작업 전·후 사진을 찍어 전송해 드리고 안전하게 문단속 후 마무리합니다.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="historyCard" style="display:none">
+        <div class="sec-head">
+          <h2 class="sec-title">🗂️ 내 요청 내역</h2>
+          <span class="sec-sub">이 기기에 저장됨</span>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">🏢 업체 정보</h2>
+          <span class="sec-sub">원룸투룸 청소박사</span>
+        </div>
+        <div class="biz-card">
+          <div class="biz-row"><span>서비스 지역</span><strong>대전광역시 전 지역</strong></div>
+          <div class="biz-row"><span>전화 상담</span><a href="tel:010-8676-2942">010-8676-2942</a></div>
+          <div class="biz-row"><span>이메일 문의</span><a href="mailto:hoodnavor@gmail.com">hoodnavor@gmail.com</a></div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="doneModal">
+  <div class="modal">
+    <h3 id="modalTitle">🎉 접수가 완료되었습니다!</h3>
+    <p id="modalDesc">담당자가 확인 후 입력하신 연락처로 빠르게 안내드리겠습니다.</p>
+    <div class="modal-pre" id="modalText"></div>
+    <div class="btn-grid" style="margin-bottom:10px">
+      <button type="button" class="btn-sub" id="modalCopy">📋 내용 복사</button>
+      <a class="btn-sub" href="tel:010-8676-2942">📞 전화 연결</a>
+    </div>
+    <button type="button" class="btn-primary" id="modalClose">확인</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function() {
+  const LS_KEY = "cheongso_baksa_web_requests_v1";
+  // 청소박사 Google Apps Script 웹앱 (접수 대장 시트 기록 + 점주 알림 메일)
+  const WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzARBEkivQTyb-h17fN6rGxokX7RrvhKZBjZn36ptWVxq2aDOn_rnTV_v5YDFfkx_14/exec";
+  const selectedServices = new Set();
+  const envState = {
+    roomType: "원룸",
+    elevator: "엘리베이터 있음",
+    parking: "주차 가능",
+    condition: "일반 생활청소",
+    pet: "반려동물 없음"
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const svcDate = $("svcDate");
+  const svcTime = $("svcTime");
+  const custName = $("custName");
+  const custPhone = $("custPhone");
+  const custDistrict = $("custDistrict");
+  const custAddr = $("custAddr");
+  const custNote = $("custNote");
+  const errorMsg = $("errorMsg");
+  const toastEl = $("toast");
+
+  function formatDateInput(d) {
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  svcDate.value = formatDateInput(tomorrow);
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => toastEl.classList.remove("show"), 2200);
+  }
+
+  $("serviceGrid").addEventListener("click", (e) => {
+    const btn = e.target.closest(".svc-btn");
+    if (!btn) return;
+    const name = btn.dataset.service;
+    if (selectedServices.has(name)) {
+      selectedServices.delete(name);
+      btn.classList.remove("active");
+    } else {
+      selectedServices.add(name);
+      btn.classList.add("active");
+    }
+    $("wasteTip").classList.toggle("show", selectedServices.has("폐기물처리"));
+    updateSummary();
+  });
+
+  document.querySelectorAll(".chip-row[data-group]").forEach((row) => {
+    row.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      row.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      envState[row.dataset.group] = chip.dataset.val;
+      updateSummary();
+    });
+  });
+
+  $("btnToday").addEventListener("click", () => { svcDate.value = formatDateInput(new Date()); updateSummary(); });
+  $("btnTomorrow").addEventListener("click", () => {
+    const d = new Date();
+    d.setDate(d.getDate() + 1);
+    svcDate.value = formatDateInput(d);
+    updateSummary();
+  });
+  $("btnWeekend").addEventListener("click", () => {
+    const d = new Date();
+    const diff = (6 - d.getDay() + 7) % 7 || 7;
+    d.setDate(d.getDate() + diff);
+    svcDate.value = formatDateInput(d);
+    updateSummary();
+  });
+
+  document.querySelectorAll(".qtag[data-add]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const add = btn.dataset.add;
+      const cur = custNote.value.trim();
+      if (!cur.includes(add)) {
+        custNote.value = cur ? `${cur}\n- ${add}` : `- ${add}`;
+        updateSummary();
+      }
+    });
+  });
+
+  custPhone.addEventListener("input", () => {
+    const num = custPhone.value.replace(/\D/g, "").slice(0, 11);
+    if (num.length < 4) custPhone.value = num;
+    else if (num.length < 8) custPhone.value = `${num.slice(0, 3)}-${num.slice(3)}`;
+    else custPhone.value = `${num.slice(0, 3)}-${num.slice(3, 7)}-${num.slice(7)}`;
+    updateSummary();
+  });
+
+  [svcDate, svcTime, custName, custDistrict, custAddr, custNote].forEach((el) => {
+    el.addEventListener("input", updateSummary);
+    el.addEventListener("change", updateSummary);
+  });
+
+  function buildRequestText() {
+    const svcs = selectedServices.size ? Array.from(selectedServices).join(", ") : "미선택";
+    const addrFull = `${custDistrict.value} ${custAddr.value.trim()}`.trim();
+    return [
+      "[원룸투룸 청소박사 서비스 요청]",
+      `• 요청 서비스: ${svcs}`,
+      `• 희망 일시: ${svcDate.value || "-"} (${svcTime.value})`,
+      `• 공간 정보: ${envState.roomType} / ${envState.condition} / ${envState.elevator} / ${envState.parking} / ${envState.pet}`,
+      `• 고객 성명: ${custName.value.trim() || "-"}`,
+      `• 연락처: ${custPhone.value.trim() || "-"}`,
+      `• 주소: ${addrFull || "-"}`,
+      `• 추가 요청사항: ${custNote.value.trim() || "없음"}`
+    ].join("\n");
+  }
+
+  function updateSummary() {
+    $("sumServices").textContent = selectedServices.size ? Array.from(selectedServices).join(", ") : "아직 선택 안 함";
+    $("sumDate").textContent = svcDate.value ? `${svcDate.value} · ${svcTime.value}` : "-";
+    $("sumEnv").textContent = `${envState.roomType} · ${envState.condition} · ${envState.elevator}`;
+    const who = [custName.value.trim(), custPhone.value.trim()].filter(Boolean).join(" / ");
+    const where = `${custDistrict.value} ${custAddr.value.trim()}`.trim();
+    $("sumCust").textContent = who || custAddr.value.trim() ? `${who || "성명 미입력"} (${where})` : "성함/연락처/주소 입력 전";
+    $("sumNote").textContent = custNote.value.trim() || "없음";
+
+    const mailSubject = encodeURIComponent(`[청소박사 요청] ${custName.value.trim() || "고객"} / ${svcDate.value || ""}`);
+    const mailBody = encodeURIComponent(buildRequestText());
+    $("btnMail").href = `mailto:hoodnavor@gmail.com?subject=${mailSubject}&body=${mailBody}`;
+    errorMsg.classList.remove("show");
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast("신청서가 복사되었습니다!")).catch(() => fallbackCopy(text));
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      showToast("신청서가 복사되었습니다!");
+    } catch (_) {
+      showToast("복사에 실패했습니다. 내용을 직접 선택해 주세요.");
+    }
+    ta.remove();
+  }
+
+  function validate() {
+    if (selectedServices.size === 0) return "원하시는 서비스 항목을 1개 이상 선택해 주세요.";
+    if (!svcDate.value) return "서비스 희망일자를 선택해 주세요.";
+    if (!custName.value.trim()) return "고객 성명을 입력해 주세요.";
+    if (custPhone.value.replace(/\D/g, "").length < 9) return "연락처를 정확히 입력해 주세요.";
+    if (!custAddr.value.trim()) return "상세주소를 입력해 주세요.";
+    return "";
+  }
+
+  function loadHistory() {
+    try { return JSON.parse(localStorage.getItem(LS_KEY) || "[]"); } catch (_) { return []; }
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function renderHistory() {
+    const list = loadHistory();
+    const card = $("historyCard");
+    const box = $("historyList");
+    if (!list.length) { card.style.display = "none"; return; }
+    card.style.display = "block";
+    box.innerHTML = "";
+    list.slice(0, 5).forEach((item, idx) => {
+      const div = document.createElement("div");
+      div.className = "hist-item";
+      const info = document.createElement("div");
+      info.innerHTML = `<strong>${escapeHtml(item.services)}</strong><br><span style="color:var(--ink-soft);font-size:12px">${escapeHtml(item.date)} · ${escapeHtml(item.name)} (${escapeHtml(item.district)})</span>`;
+      const del = document.createElement("button");
+      del.type = "button";
+      del.className = "hist-del";
+      del.textContent = "삭제";
+      del.addEventListener("click", () => {
+        const cur = loadHistory();
+        cur.splice(idx, 1);
+        localStorage.setItem(LS_KEY, JSON.stringify(cur));
+        renderHistory();
+      });
+      div.appendChild(info);
+      div.appendChild(del);
+      box.appendChild(div);
+    });
+  }
+
+  $("btnSubmit").addEventListener("click", async () => {
+    const err = validate();
+    if (err) {
+      errorMsg.textContent = err;
+      errorMsg.classList.add("show");
+      return;
+    }
+
+    const btn = $("btnSubmit");
+    const text = buildRequestText();
+    const svcs = Array.from(selectedServices).join(", ");
+
+    btn.disabled = true;
+    btn.textContent = "접수 처리 중...";
+
+    // Apps Script 웹앱이 읽는 필드명(Code.gs의 submitRequest)과 정확히 맞춘다.
+    const payload = {
+      services: svcs,
+      date: svcDate.value,
+      time: svcTime.value,
+      roomType: envState.roomType,
+      condition: envState.condition,
+      elevator: envState.elevator,
+      parking: envState.parking,
+      pet: envState.pet,
+      name: custName.value.trim(),
+      phone: custPhone.value.trim(),
+      district: custDistrict.value,
+      addr: custAddr.value.trim(),
+      note: custNote.value.trim()
+    };
+
+    let sentOk = false;
+    let timedOut = false;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => { timedOut = true; ctrl.abort(); }, 3500);
+    try {
+      await fetch(WEBAPP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        keepalive: true,
+        signal: ctrl.signal,
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+      // no-cors 응답은 opaque라 내용을 읽을 수 없다. 예외 없이 끝나면 전송 성공으로 본다.
+      sentOk = true;
+    } catch (_) {
+    } finally {
+      clearTimeout(timer);
+    }
+
+    btn.disabled = false;
+    btn.textContent = "✅ 서비스 요청 바로 접수하기";
+
+    const list = loadHistory();
+    list.unshift({
+      services: svcs,
+      date: `${svcDate.value} (${svcTime.value})`,
+      name: custName.value.trim(),
+      district: custDistrict.value,
+      createdAt: new Date().toISOString()
+    });
+    localStorage.setItem(LS_KEY, JSON.stringify(list.slice(0, 10)));
+    renderHistory();
+
+    $("modalTitle").textContent = (sentOk || timedOut) ? "🎉 접수가 완료되었습니다!" : "📋 요청서가 저장되었습니다";
+    $("modalDesc").textContent = (sentOk || timedOut)
+      ? "담당자에게 접수 내용이 전송되었습니다. 입력하신 연락처로 빠르게 안내드리겠습니다."
+      : "네트워크 상태 등으로 자동 전송이 지연되었습니다. 아래 내용을 복사해 문자나 전화(010-8676-2942)로 바로 보내주세요.";
+    $("modalText").textContent = text;
+    $("doneModal").classList.add("show");
+  });
+
+  $("btnCopy").addEventListener("click", () => copyText(buildRequestText()));
+  $("modalCopy").addEventListener("click", () => copyText($("modalText").textContent));
+  $("modalClose").addEventListener("click", () => $("doneModal").classList.remove("show"));
+  $("doneModal").addEventListener("click", (e) => { if (e.target === $("doneModal")) $("doneModal").classList.remove("show"); });
+
+  document.querySelectorAll(".faq-q").forEach((btn) => {
+    btn.addEventListener("click", () => btn.parentElement.classList.toggle("open"));
+  });
+
+  updateSummary();
+  renderHistory();
+})();
+</script>
+</body>
+</html>

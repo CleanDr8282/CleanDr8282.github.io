@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI유통 모바일 미리보기</title>
+<style>
+  html,body{margin:0;height:100%;background:#0B1120;font-family:sans-serif}
+  body{display:grid;place-items:center}
+  .phone{width:390px;height:844px;border-radius:44px;background:#000;padding:11px;box-sizing:border-box;
+    box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
+  .screen{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff}
+  iframe{width:100%;height:100%;border:0;display:block}
+</style>
+</head>
+<body>
+<div class="phone"><div class="screen"><iframe id="f" src="/ai-yutong/index.html"></iframe></div></div>
+<script>
+  var p = new URLSearchParams(location.search);
+  var f = document.getElementById('f');
+  var src = '/ai-yutong/index.html?t=' + Date.now() + (p.get('m') === 'ai' ? '#ai' : '');
+  f.src = src;
+  f.onload = function(){
+    var y = parseInt(p.get('y') || '0', 10);
+    if (y) setTimeout(function(){ try { f.contentWindow.scrollTo(0, y); } catch(e){} }, 700);
+  };
+</script>
+</body>
+</html>

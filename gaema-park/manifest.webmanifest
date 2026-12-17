@@ -1,0 +1,19 @@
+{
+  "name": "개마공원 - 반려동물 이별 케어",
+  "short_name": "개마공원",
+  "description": "협력 동물병원·수의사와 함께하는 반려동물 이별·안락사 상담, 운구·화장 장례, 노령견·노령묘 용품.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/gaema-park/",
+  "scope": "/gaema-park/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f2ea",
+  "theme_color": "#2b3f43",
+  "categories": ["lifestyle", "shopping"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
