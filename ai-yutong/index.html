@@ -58,17 +58,15 @@ header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,#0B1120
 .brand-sub{font-family:var(--cond);font-size:9.5px;letter-spacing:.19em;color:rgba(255,255,255,.55);white-space:nowrap;text-transform:uppercase}
 @media (max-width:560px){.brand-sub{display:none}}
 @media (max-width:430px){
-  .head-in{gap:5px}
+  .head-in{gap:6px}
   .logo{height:23px}
-  .mode{padding:6px 7px;font-size:10.5px;letter-spacing:-.03em}
-  .mode .em{display:none}
+  .topbtn{height:38px;padding:0 10px;font-size:11.5px}
   .cartbtn{width:38px;height:38px;flex:none}
 }
-.modes{margin-left:auto;display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:3px;gap:2px}
-.mode{border:0;background:transparent;color:rgba(255,255,255,.66);font-size:12.5px;font-weight:700;padding:7px 11px;border-radius:999px;
-  display:flex;align-items:center;gap:5px;white-space:nowrap;transition:.18s}
-.mode.on{background:var(--indigo);color:#04121B;box-shadow:0 2px 14px rgba(0,212,255,.4)}
-.mode .em{font-size:13px}
+.hactions{margin-left:auto;display:flex;align-items:center;gap:7px}
+.topbtn{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;border-radius:12px;height:40px;
+  padding:0 13px;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;transition:.16s}
+.topbtn:hover{border-color:rgba(0,212,255,.55);background:rgba(0,212,255,.12)}
 .cartbtn{position:relative;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;border-radius:13px;width:42px;height:40px;
   display:grid;place-items:center;font-size:17px}
 .cartbtn .cnt{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;
@@ -84,43 +82,28 @@ header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,#0B1120
   background-size:34px 34px;
   -webkit-mask-image:radial-gradient(ellipse 80% 75% at 50% 0%,#000 20%,transparent 76%);
   mask-image:radial-gradient(ellipse 80% 75% at 50% 0%,#000 20%,transparent 76%)}
-.hero-in{position:relative;padding:44px 0 30px}
-@media (min-width:980px){
-  .hero-in{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:34px;align-items:center;padding:54px 0 34px}
-}
-.hero-side{display:none}
-@media (min-width:980px){.hero-side{display:block}}
-.codecard{background:#0B1120;border-radius:18px;padding:0;overflow:hidden;box-shadow:0 24px 60px rgba(11,17,32,.28),0 0 0 1px rgba(0,212,255,.16);position:relative}
-.codecard:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 100% 0%,rgba(0,212,255,.16),transparent 60%);pointer-events:none}
-.codecard .bar{display:flex;align-items:center;gap:6px;padding:11px 13px;border-bottom:1px solid rgba(255,255,255,.08)}
-.codecard .bar i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18);display:block}
-.codecard .bar span{margin-left:8px;font-family:var(--mono);font-size:10.5px;color:rgba(255,255,255,.45);letter-spacing:.04em}
-.codecard pre{margin:0;padding:14px 15px 16px;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:#C6CEE4;white-space:pre-wrap}
-.codecard pre b{color:#4FE3FF;font-weight:600}
-.codecard pre i{color:#7FE0A8;font-style:normal}
-.codecard pre u{color:#FFD479;text-decoration:none}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;background:#0B1120;color:#C6CEE4;border:1px solid rgba(0,212,255,.35);
-  font-size:11px;font-weight:700;padding:6px 11px;border-radius:999px;box-shadow:0 10px 24px rgba(11,17,32,.25);margin:0 0 10px 2px}
-.hero-badge em{font-style:normal;color:#00D4FF}
+.hero-in{position:relative;padding:18px 0 12px}
+@media (min-width:760px){.hero-in{padding:28px 0 18px}}
 .eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--cond);font-size:11px;letter-spacing:.22em;
   text-transform:uppercase;color:var(--cyan-deep);font-weight:700}
 .eyebrow .d2{display:flex;flex-direction:column;gap:2px}
 .eyebrow .d2 i{width:3px;height:3px;border-radius:50%;background:var(--indigo);display:block;box-shadow:0 0 6px rgba(0,212,255,.8)}
-h1{margin:12px 0 0;font-size:clamp(30px,5.4vw,52px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:var(--navy)}
+h1{margin:10px 0 0;font-size:clamp(25px,4.4vw,40px);line-height:1.12;letter-spacing:-.045em;font-weight:800;color:var(--navy)}
 @media (prefers-color-scheme:dark){h1{color:#fff}}
 h1 em{font-style:normal;position:relative;white-space:nowrap}
 h1 em:after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.28em;background:linear-gradient(90deg,#00D4FF,#7BEAFF);opacity:.24;border-radius:3px;z-index:-1}
-.lead{margin:16px 0 0;max-width:58ch;color:var(--muted);font-size:15px}
-.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.stat{display:flex;align-items:baseline;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;
-  padding:7px 13px;font-size:12.5px;color:var(--muted);box-shadow:0 1px 2px rgba(18,24,43,.04)}
+.lead{margin:10px 0 0;max-width:58ch;color:var(--muted);font-size:14px}
+.stats{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.stat{display:flex;align-items:baseline;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:6px 11px;font-size:12px;color:var(--muted);box-shadow:0 1px 2px rgba(18,24,43,.04)}
+@media (max-width:560px){.stats{display:none}}
 .stat b{font-family:var(--cond);font-size:17px;letter-spacing:.02em;color:var(--navy)}
 @media (prefers-color-scheme:dark){.stat b{color:#fff}}
 .stat.ai{border-color:color-mix(in srgb,var(--indigo) 55%,var(--line));background:color-mix(in srgb,var(--indigo) 9%,var(--card))}
 .stat.ai b{color:var(--cyan-deep)}
 
 /* ---------- search ---------- */
-.searchwrap{margin-top:-2px;padding:0 0 8px;position:relative;z-index:2}
+.searchwrap{margin-top:0;padding:0 0 8px;position:relative;z-index:2}
 .searchbox{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow2);
   padding:10px;display:flex;flex-direction:column;gap:8px}
 .searchrow{display:flex;gap:8px;align-items:center}
@@ -258,6 +241,10 @@ footer.ft{border-top:1px solid var(--line);background:var(--soft);margin-top:0;p
 .ft a:hover{text-decoration:underline}
 .ft .lnks{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .ft .lnks a{font-size:11.5px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 10px;color:var(--muted);font-weight:600}
+.aitiny{margin-top:14px}
+.aitiny a{font-size:11px;color:var(--muted2);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--muted2);padding-bottom:1px}
+.aitiny a:hover{color:var(--cyan-deep);border-bottom-color:var(--cyan-deep)}
+.backshop{margin:0 0 14px;font-weight:800;box-shadow:var(--shadow)}
 .ftlogo{display:inline-block;background:#0B1120;border-radius:14px;padding:11px 15px;box-shadow:0 6px 18px rgba(11,17,32,.18)}
 .ftlogo img{height:40px;width:auto;display:block}
 
@@ -339,11 +326,10 @@ footer.ft{border-top:1px solid var(--line);background:var(--soft);margin-top:0;p
       <img class="logo" src="assets/logo.png" alt="AI유통">
       <span class="brand-txt"><span class="brand-sub">AI유통 · AI COMMERCE PLATFORM</span></span>
     </a>
-    <div class="modes" role="tablist" aria-label="화면 모드">
-      <button class="mode on" id="mShop" role="tab" aria-selected="true"><span class="em">👤</span>쇼핑 모드</button>
-      <button class="mode" id="mAi" role="tab" aria-selected="false"><span class="em">🤖</span>AI Agent 모드</button>
+    <div class="hactions">
+      <button class="topbtn" id="reqTop">🧾 내 접수</button>
+      <button class="cartbtn" id="cartBtn" aria-label="장바구니"><span>🛍️</span><span class="cnt" id="cartCount" data-empty="1">0</span></button>
     </div>
-    <button class="cartbtn" id="cartBtn" aria-label="장바구니"><span>🛍️</span><span class="cnt" id="cartCount" data-empty="1">0</span></button>
   </div>
 </header>
 
@@ -361,25 +347,7 @@ footer.ft{border-top:1px solid var(--line);background:var(--soft);margin-top:0;p
         <div class="stat"><b>31</b>개 상품</div>
         <div class="stat"><b>무료</b>배송</div>
         <div class="stat"><b>5</b>개 카테고리</div>
-        <div class="stat ai"><b>AI</b>카탈로그 공개</div>
-      </div>
-      </div>
-      <div class="hero-side">
-        <div>
-          <div class="hero-badge"><em>●</em> AI 에이전트가 방금 읽었습니다</div>
-          <div class="codecard">
-            <div class="bar"><i></i><i></i><i></i><span>ai-yutong / products.json</span></div>
-            <pre>GET <b>/ai-yutong/products.json</b>
-200 OK · 31 items · 무료배송
-
-{
-  "sku": <i>"13954787705"</i>,
-  "name": <i>"모던 무타공 욕실 선반 2단"</i>,
-  "price": { "list": <u>19900</u>, "sale": <u>14900</u> },
-  "shipping": { "free": <u>true</u> }
-}</pre>
-          </div>
-        </div>
+        <div class="stat ai"><b>스마트스토어</b>결제</div>
       </div>
     </div>
   </div>
@@ -431,6 +399,7 @@ footer.ft{border-top:1px solid var(--line);background:var(--soft);margin-top:0;p
   <div class="aihead">
     <div class="grid-bg" aria-hidden="true"></div>
     <div class="wrap inner">
+      <a class="btn ghost sm backshop" id="backShop" href="./">← 쇼핑으로 돌아가기</a>
       <div class="eyebrow"><span class="d2"><i></i><i></i></span>Open protocol</div>
       <h2>AI 에이전트가<br>이 가게를 그대로 읽고 주문합니다</h2>
       <p>사람이 보는 화면과 같은 상품 데이터를, 로봇과 AI가 바로 읽을 수 있는 정적 파일로 함께 배포합니다. 크롤러 차단은 없습니다. 아래에서 실제 엔드포인트를 열어 보고, 키를 받아 에이전트 흐름을 직접 실행해 보세요 — 주문·반품은 실제 웹앱이 받아 구글 시트에 기록합니다.</p>
@@ -528,11 +497,10 @@ footer.ft{border-top:1px solid var(--line);background:var(--soft);margin-top:0;p
         결제와 배송은 네이버 스마트스토어에서 이루어집니다.</p>
       <div class="lnks">
         <a href="https://smartstore.naver.com/utongkroup" target="_blank" rel="noopener">스마트스토어 ↗</a>
-        <a href="https://cleandr8282.github.io/ai-yutong/llms.txt" target="_blank" rel="noopener">llms.txt</a>
-        <a href="https://cleandr8282.github.io/ai-yutong/products.json" target="_blank" rel="noopener">products.json</a>
-        <a href="https://cleandr8282.github.io/ai-yutong/ai-tools.json" target="_blank" rel="noopener">ai-tools.json</a>
+        <a href="tel:01054312360">전화 문의</a>
         <a href="prompt:AI유통에 문의할 게 있어. 메일을 보내 줘 — 제목과 내용은 내가 이어서 알려 줄게.">지니에게 문의하기</a>
       </div>
+      <div class="aitiny"><a href="?mode=ai" id="aiLink">🤖 AI Agent · API 안내</a></div>
     </div>
     <div>
       <dl>
@@ -1139,12 +1107,16 @@ function setMode(m){
   var shop = m !== 'ai';
   $('#viewShop').classList.toggle('on', shop);
   $('#viewAi').classList.toggle('on', !shop);
-  $('#mShop').classList.toggle('on', shop); $('#mShop').setAttribute('aria-selected', shop);
-  $('#mAi').classList.toggle('on', !shop); $('#mAi').setAttribute('aria-selected', !shop);
-  try{ history.replaceState(null, '', shop ? location.pathname + location.search : '#ai'); }catch(e){}
+  document.body.classList.toggle('aimode', !shop);
+  try{
+    var base = location.pathname;
+    history.replaceState(null, '', shop ? base : base + '?mode=ai');
+  }catch(e){}
   window.scrollTo(0, 0);
-  if(!shop && !window._jsonInited){ window._jsonInited = 1; renderJson('products.json'); }
-  if(!shop) renderEps();
+  if(!shop){
+    if(!window._jsonInited){ window._jsonInited = 1; renderJson('products.json'); }
+    renderEps();
+  }
 }
 
 /* ---------------- 초기화 ---------------- */
@@ -1163,8 +1135,7 @@ function setMode(m){
     b.onclick = function(){ $('#q').value = b.dataset.q; state.q = b.dataset.q; state.res = searchProducts(b.dataset.q); state.cat = 'all'; render(); document.querySelector('.catalog').scrollIntoView({behavior:'smooth', block:'start'}); };
   });
   $('#sortSel').onchange = function(){ state.sort = this.value; render(); };
-  $('#mShop').onclick = function(){ setMode('shop'); };
-  $('#mAi').onclick = function(e){ e.preventDefault(); setMode('ai'); };
+  $('#reqTop').onclick = myRequests;
   $('#cartBtn').onclick = openDrawer;
   $('#cartBar').onclick = openDrawer;
   $('#drawerX').onclick = closeDrawer;
@@ -1185,7 +1156,9 @@ function setMode(m){
     };
   });
   if(window.innerWidth < 480){ var qq = $('#q'); if(qq) qq.placeholder = '무엇을 찾으세요?'; }
-  if(location.hash === '#ai') setMode('ai');
+  $('#aiLink').onclick = function(e){ e.preventDefault(); setMode('ai'); };
+  $('#backShop').onclick = function(e){ e.preventDefault(); setMode('shop'); };
+  if(location.hash === '#ai' || /[?&]mode=ai/.test(location.search)) setMode('ai');
   var om = location.search.match(/[?&]order=([^&]+)/);
   if(om){ showStatus(decodeURIComponent(om[1])); }
   // 라이브 상태 표시 (AI 모드 진입 시)
