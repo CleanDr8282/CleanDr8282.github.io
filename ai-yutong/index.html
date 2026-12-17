@@ -921,6 +921,17 @@ function returnSheet(){
     '<div class="field"><label>상세 내용</label><textarea name="detail" placeholder="어떤 문제인지 적어 주세요"></textarea></div>' +
     '<button class="btn primary" style="width:100%" type="submit">접수하기</button></form>' +
     '<div class="note">수거는 한진택배, 수령 후 7일 이내 접수분만 처리됩니다. 단순변심 반품 배송비는 상품별 3,000~4,000원입니다.<br>스마트스토어에서 주문하셨다면 접수번호 대신 고객센터(010-5431-2360)로 알려 주세요.</div>');
+  var oidInput = $('#retForm').order_id, skuSel = $('#retForm').sku;
+  function syncSku(){
+    var oid = oidInput.value.trim();
+    var o = orders.filter(function(x){ return x.id === oid; })[0];
+    if(o && o.items && o.items[0] && o.items[0].sku){
+      for(var i = 0; i < skuSel.options.length; i++){ if(skuSel.options[i].value === o.items[0].sku){ skuSel.selectedIndex = i; break; } }
+    }
+  }
+  oidInput.addEventListener('change', syncSku);
+  oidInput.addEventListener('input', syncSku);
+  syncSku();
   $('#retForm').onsubmit = function(e){
     e.preventDefault();
     var f = e.target, oid = f.order_id.value.trim();
