@@ -903,6 +903,34 @@ function orderDone(o, res){
     '<button class="btn ghost" style="width:100%;margin-top:8px" id="okClose">닫기</button>');
   $('#okClose').onclick = closeSheet;
 }
+function showStatus(id){
+  openSheet('접수 상태 조회',
+    '<div class="note" id="stBody">접수번호 <b>' + esc(id) + '</b>를 조회하는 중…</div>');
+  apiGet('?action=status&order_id=' + encodeURIComponent(id)).then(function(res){
+    var el = document.getElementById('stBody');
+    if(!el) return;
+    if(!res || !res.ok){
+      el.innerHTML = '접수번호 <b>' + esc(id) + '</b>를 찾지 못했습니다.<br>번호를 다시 확인하시거나 고객센터(010-5431-2360)로 알려 주세요.';
+      return;
+    }
+    var o = res.order, rows = (o.items || []).map(function(i){
+      return '<div class="row" style="margin-bottom:8px"><div class="t"><b>' + esc(i.name || i.sku) + '</b><span>' + (i.option ? esc(i.option) + ' · ' : '') + i.qty + '개 · ' + won(i.amount || ((i.price || 0) * i.qty)) + '원</span></div></div>';
+    }).join('');
+    var rs = (o.returns || []).map(function(r){
+      return '<div class="row" style="margin-bottom:8px"><div class="t"><b>' + esc(r.return_id) + '</b><span>' + esc(r.type) + ' · ' + esc(r.reason) + ' · ' + esc(r.received_at) + '</span></div><span class="st" style="font-size:10.5px">' + statusLabel(r.status) + '</span></div>';
+    }).join('');
+    el.innerHTML =
+      '<div class="okbig" style="padding-bottom:6px"><div style="font-weight:800;font-size:16px">' + esc(id) + '</div>' +
+      '<div style="font-size:12px;color:var(--muted);margin-top:4px">' + esc(o.received_at || '') + ' · ' + statusLabel(o.status) + '</div>' +
+      '<div style="font-size:12px;color:var(--muted)">' + won(o.total || 0) + '원</div></div>' +
+      (rows ? '<div class="olist">' + rows + '</div>' : '') +
+      (rs ? '<div style="font-size:12px;font-weight:800;color:var(--muted);margin:12px 0 6px">반품·교환</div>' + rs : '') +
+      '<div class="note" style="margin-top:12px">결제·배송은 스마트스토어 주문 내역에서 확인하실 수 있습니다. 문의 010-5431-2360</div>';
+  }).catch(function(err){
+    var el = document.getElementById('stBody');
+    if(el) el.innerHTML = '지금은 서버에 연결할 수 없습니다. 잠시 후 다시 열어 주세요. (' + esc(err.message) + ')';
+  });
+}
 function returnSheet(){
   var orders = LS.keys('aiyt.order.').map(function(k){ return LS.get(k, null); }).filter(Boolean)
     .sort(function(a, b){ return b.ts - a.ts; });
@@ -1158,6 +1186,8 @@ function setMode(m){
   });
   if(window.innerWidth < 480){ var qq = $('#q'); if(qq) qq.placeholder = '무엇을 찾으세요?'; }
   if(location.hash === '#ai') setMode('ai');
+  var om = location.search.match(/[?&]order=([^&]+)/);
+  if(om){ showStatus(decodeURIComponent(om[1])); }
   // 라이브 상태 표시 (AI 모드 진입 시)
 })();
 </script>
