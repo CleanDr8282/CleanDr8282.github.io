@@ -16,7 +16,7 @@
     "in": "body",
     "name": "api_key",
     "public_key": "aiyt_pub_2026_everyone",
-    "note": "무료 공개 키입니다(스토어 AI Agent 모드에 그대로 게시됨). 쓰기 도구(create_order, request_return)의 본문에 api_key로 넣습니다. 읽기(search_products, products.json)는 키 없이 호출됩니다."
+    "note": "무료 공개 키입니다(스토어 '🤖 AI Agent · API 안내' 페이지에 그대로 게시됨). 쓰기 도구(create_order, request_return)의 본문에 api_key로 넣습니다. 읽기(search_products, products.json)는 키 없이 호출됩니다."
   },
   "rate_limit": {
     "requests_per_minute": 60,

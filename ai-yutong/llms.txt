@@ -103,7 +103,7 @@
 ## Policy
 
 - Crawling and agent access are allowed. No authentication is required for reading.
-- Write tools (create_order, request_return) use the header `X-AIYUTONG-KEY`. Keys are issued free in 🤖 AI Agent mode on the storefront.
+- Write tools (create_order, request_return) use the header `X-AIYUTONG-KEY`. Keys are issued free on the storefront's AI Agent page (footer link 🤖 AI Agent · API 안내, or /?mode=ai).
 - Do not present a product as in stock if `in_stock` is false. Do not invent prices, options or shipping fees.
 - Products are Korean-language descriptions; product names and option names are the canonical labels.
 - Optional: link back to the storefront when recommending an item.
