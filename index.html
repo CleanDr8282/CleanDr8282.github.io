@@ -812,6 +812,7 @@
   const tomorrow = new Date();
   tomorrow.setDate(tomorrow.getDate() + 1);
   svcDate.value = formatDateInput(tomorrow);
+  svcDate.min = formatDateInput(new Date());
 
   function showToast(msg) {
     toastEl.textContent = msg;
@@ -827,9 +828,11 @@
     if (selectedServices.has(name)) {
       selectedServices.delete(name);
       btn.classList.remove("active");
+      btn.setAttribute("aria-pressed", "false");
     } else {
       selectedServices.add(name);
       btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
     }
     $("wasteTip").classList.toggle("show", selectedServices.has("폐기물처리"));
     updateSummary();
@@ -855,7 +858,7 @@
   });
   $("btnWeekend").addEventListener("click", () => {
     const d = new Date();
-    const diff = (6 - d.getDay() + 7) % 7 || 7;
+    const diff = d.getDay() === 0 ? 0 : 6 - d.getDay(); // 토·일에는 오늘
     d.setDate(d.getDate() + diff);
     svcDate.value = formatDateInput(d);
     updateSummary();
@@ -873,10 +876,7 @@
   });
 
   custPhone.addEventListener("input", () => {
-    const num = custPhone.value.replace(/\D/g, "").slice(0, 11);
-    if (num.length < 4) custPhone.value = num;
-    else if (num.length < 8) custPhone.value = `${num.slice(0, 3)}-${num.slice(3)}`;
-    else custPhone.value = `${num.slice(0, 3)}-${num.slice(3, 7)}-${num.slice(7)}`;
+    custPhone.value = formatPhone(custPhone.value);
     updateSummary();
   });
 
@@ -884,6 +884,26 @@
     el.addEventListener("input", updateSummary);
     el.addEventListener("change", updateSummary);
   });
+
+  // 010-0000-0000, 02-000-0000, 042-000-0000 모두 알맞게 끊는다.
+  function formatPhone(v) {
+    const head = v.replace(/\D/g, "").startsWith("02") ? 2 : 3;
+    const num = v.replace(/\D/g, "").slice(0, head + 8);
+    const rest = num.slice(head);
+    if (!rest) return num;
+    const mid = rest.length > 7 ? 4 : 3;
+    return rest.length > mid ? `${num.slice(0, head)}-${rest.slice(0, mid)}-${rest.slice(mid)}` : `${num.slice(0, head)}-${rest}`;
+  }
+
+  // 같은 내용을 다시 보내면 같은 번호를 써서 접수 대장에 두 번 적히지 않게 한다.
+  let lastSent = { body: "", id: "" };
+  function requestIdFor(body) {
+    if (lastSent.body !== body) {
+      const rnd = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
+      lastSent = { body, id: rnd };
+    }
+    return lastSent.id;
+  }
 
   function buildRequestText() {
     const svcs = selectedServices.size ? Array.from(selectedServices).join(", ") : "미선택";
@@ -941,6 +961,7 @@
   function validate() {
     if (selectedServices.size === 0) return "원하시는 서비스 항목을 1개 이상 선택해 주세요.";
     if (!svcDate.value) return "서비스 희망일자를 선택해 주세요.";
+    if (svcDate.value < formatDateInput(new Date())) return "희망일자는 오늘이나 그 뒤로 선택해 주세요.";
     if (!custName.value.trim()) return "고객 성명을 입력해 주세요.";
     if (custPhone.value.replace(/\D/g, "").length < 9) return "연락처를 정확히 입력해 주세요.";
     if (!custAddr.value.trim()) return "상세주소를 입력해 주세요.";
@@ -948,7 +969,13 @@
   }
 
   function loadHistory() {
-    try { return JSON.parse(localStorage.getItem(LS_KEY) || "[]"); } catch (_) { return []; }
+    try {
+      const list = JSON.parse(localStorage.getItem(LS_KEY) || "[]");
+      return Array.isArray(list) ? list.filter((x) => x && typeof x === "object") : [];
+    } catch (_) { return []; }
+  }
+  function storeHistory(list) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(list.slice(0, 10))); } catch (_) { /* 저장이 막힌 브라우저에서도 접수는 이어진다 */ }
   }
 
   function escapeHtml(s) {
@@ -974,7 +1001,7 @@
       del.addEventListener("click", () => {
         const cur = loadHistory();
         cur.splice(idx, 1);
-        localStorage.setItem(LS_KEY, JSON.stringify(cur));
+        storeHistory(cur);
         renderHistory();
       });
       div.appendChild(info);
@@ -1015,22 +1042,26 @@
       note: custNote.value.trim()
     };
 
-    let sentOk = false;
-    let timedOut = false;
+    payload.requestId = requestIdFor(JSON.stringify(payload));
+
+    // done: 접수 대장이 받았다고 답함 / failed: 받지 못했다고 답함 / unknown: 답을 확인하지 못함
+    let result = "unknown";
+    let reason = "";
     const ctrl = new AbortController();
-    const timer = setTimeout(() => { timedOut = true; ctrl.abort(); }, 3500);
+    const timer = setTimeout(() => ctrl.abort(), 20000);
     try {
-      await fetch(WEBAPP_URL, {
+      const res = await fetch(WEBAPP_URL, {
         method: "POST",
-        mode: "no-cors",
         keepalive: true,
         signal: ctrl.signal,
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       });
-      // no-cors 응답은 opaque라 내용을 읽을 수 없다. 예외 없이 끝나면 전송 성공으로 본다.
-      sentOk = true;
+      const data = await res.json();
+      if (data && data.ok === true) result = "done";
+      else if (data && data.ok === false) { result = "failed"; reason = String(data.message || ""); }
     } catch (_) {
+      // 시간 초과나 연결 문제: 보냈는지 알 수 없으므로 완료라고 말하지 않는다.
     } finally {
       clearTimeout(timer);
     }
@@ -1039,20 +1070,22 @@
     btn.textContent = "✅ 서비스 요청 바로 접수하기";
 
     const list = loadHistory();
-    list.unshift({
+    if (result !== "failed") list.unshift({
       services: svcs,
       date: `${svcDate.value} (${svcTime.value})`,
       name: custName.value.trim(),
       district: custDistrict.value,
       createdAt: new Date().toISOString()
     });
-    localStorage.setItem(LS_KEY, JSON.stringify(list.slice(0, 10)));
+    storeHistory(list);
     renderHistory();
 
-    $("modalTitle").textContent = (sentOk || timedOut) ? "🎉 접수가 완료되었습니다!" : "📋 요청서가 저장되었습니다";
-    $("modalDesc").textContent = (sentOk || timedOut)
-      ? "담당자에게 접수 내용이 전송되었습니다. 입력하신 연락처로 빠르게 안내드리겠습니다."
-      : "네트워크 상태 등으로 자동 전송이 지연되었습니다. 아래 내용을 복사해 문자나 전화(010-8676-2942)로 바로 보내주세요.";
+    $("modalTitle").textContent = { done: "🎉 접수가 완료되었습니다!", failed: "⚠️ 접수되지 않았습니다", unknown: "📋 전달됐는지 확인하지 못했습니다" }[result];
+    $("modalDesc").textContent = {
+      done: "담당자에게 접수 내용이 전송되었습니다. 입력하신 연락처로 빠르게 안내드리겠습니다.",
+      failed: `${reason ? reason + " " : ""}아래 내용을 복사해 문자나 전화(010-8676-2942)로 보내 주세요.`,
+      unknown: "접수가 됐을 수도 있지만 확인이 되지 않았습니다. 아래 내용을 복사해 문자나 전화(010-8676-2942)로 한 번 더 알려 주세요."
+    }[result];
     $("modalText").textContent = text;
     $("doneModal").classList.add("show");
   });
